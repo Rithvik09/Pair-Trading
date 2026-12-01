@@ -1,26 +1,10 @@
 {
-  "cash": 109003.34270929077,
+  "cash": 108458.4852091509,
   "starting_cash": 100000.0,
   "blocked": [
     "VMRK/CPT"
   ],
   "positions": {
-    "SSD/WMS": {
-      "y": "SSD",
-      "x": "WMS",
-      "side": "short_spread",
-      "entry_date": "2026-10-27",
-      "entry_y": 191.66000366210938,
-      "entry_x": 130.94000244140625,
-      "y_shares": -30,
-      "x_shares": 32,
-      "beta": 0.7383673891937649,
-      "entry_z": 3.08934291240704,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0025,
-      "borrow_fee_x": 0.0
-    },
     "PENN/CZR": {
       "y": "PENN",
       "x": "CZR",
@@ -75,7 +59,7 @@
       "side": "short_spread",
       "entry_date": "2026-11-11",
       "entry_y": 138.91000366210938,
-      "entry_x": 19.799999237060547,
+      "entry_x": 19.719877243041992,
       "y_shares": -44,
       "x_shares": 194,
       "beta": 0.6278462402001844,
@@ -106,7 +90,7 @@
       "x": "THG",
       "side": "short_spread",
       "entry_date": "2026-11-17",
-      "entry_y": 270.42999267578125,
+      "entry_y": 269.3582458496094,
       "entry_x": 248.0,
       "y_shares": -20,
       "x_shares": 18,
@@ -176,6 +160,22 @@
       "x_shares": -6,
       "beta": 0.8949917309840781,
       "entry_z": -2.44360343111914,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "REG/IVT": {
+      "y": "REG",
+      "x": "IVT",
+      "side": "long_spread",
+      "entry_date": "2026-11-30",
+      "entry_y": 73.87000274658203,
+      "entry_x": 31.5,
+      "y_shares": 85,
+      "x_shares": -115,
+      "beta": 0.5747562267338878,
+      "entry_z": -2.12800299348638,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0,
@@ -820,50 +820,72 @@
       "borrow": 0.07532000160217286,
       "pnl": 1034.6443126239776,
       "reason": "converged"
+    },
+    {
+      "y": "SSD",
+      "x": "WMS",
+      "side": "short_spread",
+      "entry_date": "2026-10-27",
+      "entry_y": 191.66000366210938,
+      "entry_x": 130.94000244140625,
+      "y_shares": -30,
+      "x_shares": 32,
+      "beta": 0.7383673891937649,
+      "entry_z": 3.08934291240704,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0,
+      "exit_date": "2026-11-30",
+      "exit_y": 197.22999572753906,
+      "exit_x": 119.48999786376953,
+      "borrow": 1.357591692606608,
+      "pnl": -544.8575001398723,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-11-27",
-    "SW/PKG": "2026-11-27",
+    "MTD/TMO": "2026-11-30",
+    "SW/PKG": "2026-11-30",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-11-27",
-    "MTDR/OXY": "2026-11-27",
-    "LKFN/RNST": "2026-11-27",
-    "BANC/FIBK": "2026-11-27",
-    "RF/FIBK": "2026-11-27",
-    "KRG/PECO": "2026-11-27",
-    "TALO/COP": "2026-11-27",
-    "ALL/THG": "2026-11-27",
-    "SHO/APLE": "2026-11-27",
-    "IESC/STRL": "2026-11-27",
-    "MTDR/CHRD": "2026-11-27",
-    "KNX/JBHT": "2026-11-27",
-    "REG/IVT": "2026-11-27",
-    "ENTG/ICHR": "2026-11-27",
-    "SPG/IVT": "2026-11-27",
-    "D/AEE": "2026-11-27",
-    "MSCI/SPGI": "2026-11-27",
-    "KKR/BX": "2026-11-27",
-    "PDFS/COHU": "2026-11-27",
-    "FELE/LECO": "2026-11-27",
-    "RES/LBRT": "2026-11-27",
-    "VMRK/CPT": "2026-11-27",
-    "RHP/APLE": "2026-11-27",
-    "FLS/PH": "2026-11-27",
-    "PENN/CZR": "2026-11-27",
-    "IESC/EME": "2026-11-27",
-    "FDS/MORN": "2026-11-27",
-    "TRNO/EGP": "2026-11-27",
-    "RES/HAL": "2026-11-27",
-    "CWT/MSEX": "2026-11-27",
-    "TRNO/FR": "2026-11-27",
-    "PWR/STRL": "2026-11-27",
-    "YETI/BC": "2026-11-27",
-    "RL/TPR": "2026-11-27",
-    "ITW/LECO": "2026-11-27",
-    "AMP/CRBG": "2026-11-27",
-    "SSD/WMS": "2026-11-27"
+    "PPL/DUK": "2026-11-30",
+    "MTDR/OXY": "2026-11-30",
+    "LKFN/RNST": "2026-11-30",
+    "BANC/FIBK": "2026-11-30",
+    "RF/FIBK": "2026-11-30",
+    "KRG/PECO": "2026-11-30",
+    "TALO/COP": "2026-11-30",
+    "ALL/THG": "2026-11-30",
+    "SHO/APLE": "2026-11-30",
+    "IESC/STRL": "2026-11-30",
+    "MTDR/CHRD": "2026-11-30",
+    "KNX/JBHT": "2026-11-30",
+    "REG/IVT": "2026-11-30",
+    "ENTG/ICHR": "2026-11-30",
+    "SPG/IVT": "2026-11-30",
+    "D/AEE": "2026-11-30",
+    "MSCI/SPGI": "2026-11-30",
+    "KKR/BX": "2026-11-30",
+    "PDFS/COHU": "2026-11-30",
+    "FELE/LECO": "2026-11-30",
+    "RES/LBRT": "2026-11-30",
+    "VMRK/CPT": "2026-11-30",
+    "RHP/APLE": "2026-11-30",
+    "FLS/PH": "2026-11-30",
+    "PENN/CZR": "2026-11-30",
+    "IESC/EME": "2026-11-30",
+    "FDS/MORN": "2026-11-30",
+    "TRNO/EGP": "2026-11-30",
+    "RES/HAL": "2026-11-30",
+    "CWT/MSEX": "2026-11-30",
+    "TRNO/FR": "2026-11-30",
+    "PWR/STRL": "2026-11-30",
+    "YETI/BC": "2026-11-30",
+    "RL/TPR": "2026-11-30",
+    "ITW/LECO": "2026-11-30",
+    "AMP/CRBG": "2026-11-30",
+    "SSD/WMS": "2026-11-30"
   },
   "orders": [
     {
@@ -2314,6 +2336,48 @@
           "ref_price": 12.260000228881836
         }
       ]
+    },
+    {
+      "pair": "REG/IVT",
+      "event": "open long_spread",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": -2.12800299348638,
+      "legs": [
+        {
+          "ticker": "REG",
+          "side": "BUY",
+          "qty": 85,
+          "ref_price": 73.87000274658203
+        },
+        {
+          "ticker": "IVT",
+          "side": "SELL SHORT",
+          "qty": 115,
+          "ref_price": 31.5
+        }
+      ]
+    },
+    {
+      "pair": "SSD/WMS",
+      "event": "close",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.22615670575827485,
+      "legs": [
+        {
+          "ticker": "SSD",
+          "side": "BUY TO COVER",
+          "qty": 30,
+          "ref_price": 197.22999572753906
+        },
+        {
+          "ticker": "WMS",
+          "side": "SELL",
+          "qty": 32,
+          "ref_price": 119.48999786376953
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -2793,6 +2857,20 @@
       "action": "close",
       "z": -0.10421716082413995,
       "reason": "z -0.10 back within \u00b10.5: the spread converged, take the profit"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REG/IVT",
+      "action": "open long_spread",
+      "z": -2.12800299348638,
+      "reason": "z -2.13 \u2264 -2.0: REG fell behind IVT, so buy REG / short IVT (hedge ratio 0.57)"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "SSD/WMS",
+      "action": "close",
+      "z": 0.22615670575827485,
+      "reason": "z +0.23 back within \u00b10.5: the spread converged, take the profit"
     }
   ],
   "equity": [
@@ -3025,6 +3103,16 @@
       "gross": 108628.8899307251,
       "margin": 54314.44496536255,
       "free": 52285.28829306949
+    },
+    {
+      "date": "2026-11-30",
+      "cash": 108458.4852091509,
+      "unrealised": -1886.2362995291621,
+      "equity": 106572.24890962173,
+      "open": 11,
+      "gross": 108663.36154937744,
+      "margin": 54331.68077468872,
+      "free": 52240.56813493301
     }
   ]
 }

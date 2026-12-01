@@ -1,72 +1,72 @@
 {
-  "cash": 26252.939163505936,
+  "cash": 25600.113024019134,
   "starting_cash": 25000.0,
   "holdings": {
     "NVDA": -7,
-    "CNC": 20,
-    "ELV": 3,
-    "HUM": 3,
-    "AKAM": -14,
     "COHR": -6,
-    "CRM": 7,
-    "FDXF": 11,
-    "FIX": -1,
-    "FTNT": -10,
-    "GNRC": -6,
-    "INTC": -21,
-    "INTU": 4,
-    "IP": 45,
-    "NKE": 38,
-    "PANW": -3,
-    "TJX": -9,
-    "UNH": 3,
     "WDC": -4,
-    "WSM": 6
+    "AXON": -3,
+    "BE": -6,
+    "BF-B": 46,
+    "EBAY": 12,
+    "GIS": 38,
+    "HRL": 58,
+    "J": 9,
+    "LITE": -2,
+    "MDT": 13,
+    "MNST": 30,
+    "MRNA": -5,
+    "MRVL": -9,
+    "SJM": 10,
+    "STX": -2,
+    "TSLA": -3,
+    "TSN": 20,
+    "WST": 3
   },
-  "last_rebalance": "2026-11-23",
+  "last_rebalance": "2026-11-30",
   "last_prices": {
-    "NVDA": 150.49000549316406,
-    "CNC": 65.77999877929688,
-    "ELV": 393.2200012207031,
-    "HUM": 405.4599914550781,
-    "AKAM": 90.62000274658203,
-    "COHR": 223.7899932861328,
-    "CRM": 198.2100067138672,
-    "FDXF": 121.06999969482422,
-    "FIX": 1128.6400146484375,
-    "FTNT": 139.47999572753906,
-    "GNRC": 219.1699981689453,
-    "INTC": 57.400001525878906,
-    "INTU": 271.94000244140625,
-    "IP": 34.290000915527344,
-    "NKE": 37.31999969482422,
-    "PANW": 366.760009765625,
-    "TJX": 143.77000427246094,
-    "UNH": 351.4100036621094,
-    "WDC": 292.1099853515625,
-    "WSM": 212.86000061035156
+    "NVDA": 152.5500030517578,
+    "COHR": 242.63999938964844,
+    "WDC": 321.6300048828125,
+    "AXON": 366.4599914550781,
+    "BE": 192.4199981689453,
+    "BF-B": 28.309999465942383,
+    "EBAY": 109.38999938964844,
+    "GIS": 34.38999938964844,
+    "HRL": 22.270000457763672,
+    "J": 144.66000366210938,
+    "LITE": 550.739990234375,
+    "MDT": 94.73999786376953,
+    "MNST": 42.369998931884766,
+    "MRNA": 243.8000030517578,
+    "MRVL": 144.92999267578125,
+    "SJM": 130.4600067138672,
+    "STX": 563.5900268554688,
+    "TSLA": 413.7300109863281,
+    "TSN": 62.79999923706055,
+    "WST": 370.7699890136719
   },
   "price_dates": {
-    "NVDA": "2026-11-27",
-    "CNC": "2026-11-27",
-    "ELV": "2026-11-27",
-    "HUM": "2026-11-27",
-    "AKAM": "2026-11-27",
-    "COHR": "2026-11-27",
-    "CRM": "2026-11-27",
-    "FDXF": "2026-11-27",
-    "FIX": "2026-11-27",
-    "FTNT": "2026-11-27",
-    "GNRC": "2026-11-27",
-    "INTC": "2026-11-27",
-    "INTU": "2026-11-27",
-    "IP": "2026-11-27",
-    "NKE": "2026-11-27",
-    "PANW": "2026-11-27",
-    "TJX": "2026-11-27",
-    "UNH": "2026-11-27",
-    "WDC": "2026-11-27",
-    "WSM": "2026-11-27"
+    "NVDA": "2026-11-30",
+    "COHR": "2026-11-30",
+    "WDC": "2026-11-30",
+    "AXON": "2026-11-30",
+    "BE": "2026-11-30",
+    "BF-B": "2026-11-30",
+    "EBAY": "2026-11-30",
+    "GIS": "2026-11-30",
+    "HRL": "2026-11-30",
+    "J": "2026-11-30",
+    "LITE": "2026-11-30",
+    "MDT": "2026-11-30",
+    "MNST": "2026-11-30",
+    "MRNA": "2026-11-30",
+    "MRVL": "2026-11-30",
+    "SJM": "2026-11-30",
+    "STX": "2026-11-30",
+    "TSLA": "2026-11-30",
+    "TSN": "2026-11-30",
+    "WST": "2026-11-30"
   },
   "orders": [
     {
@@ -1412,6 +1412,516 @@
           "ref_price": 212.1300048828125
         }
       ]
+    },
+    {
+      "pair": "REVERSAL AKAM",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "AKAM",
+          "side": "BUY TO COVER",
+          "qty": 14,
+          "ref_price": 94.0999984741211
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL AXON",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "AXON",
+          "side": "SELL SHORT",
+          "qty": 3,
+          "ref_price": 366.4599914550781
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL BE",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "BE",
+          "side": "SELL SHORT",
+          "qty": 6,
+          "ref_price": 192.4199981689453
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL BF-B",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "BF-B",
+          "side": "BUY",
+          "qty": 46,
+          "ref_price": 28.309999465942383
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL CNC",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "CNC",
+          "side": "SELL",
+          "qty": 20,
+          "ref_price": 66.55000305175781
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL CRM",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "CRM",
+          "side": "SELL",
+          "qty": 7,
+          "ref_price": 193.55999755859375
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL EBAY",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "EBAY",
+          "side": "BUY",
+          "qty": 12,
+          "ref_price": 109.38999938964844
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL ELV",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "ELV",
+          "side": "SELL",
+          "qty": 3,
+          "ref_price": 390.3399963378906
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL FDXF",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "FDXF",
+          "side": "SELL",
+          "qty": 11,
+          "ref_price": 125.70999908447266
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL FIX",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "FIX",
+          "side": "BUY TO COVER",
+          "qty": 1,
+          "ref_price": 1153.02001953125
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL FTNT",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "FTNT",
+          "side": "BUY TO COVER",
+          "qty": 10,
+          "ref_price": 144.4199981689453
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL GIS",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "GIS",
+          "side": "BUY",
+          "qty": 38,
+          "ref_price": 34.38999938964844
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL GNRC",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "GNRC",
+          "side": "BUY TO COVER",
+          "qty": 6,
+          "ref_price": 219.47999572753906
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL HRL",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "HRL",
+          "side": "BUY",
+          "qty": 58,
+          "ref_price": 22.270000457763672
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL HUM",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "HUM",
+          "side": "SELL",
+          "qty": 3,
+          "ref_price": 413.0799865722656
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL INTC",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "INTC",
+          "side": "BUY TO COVER",
+          "qty": 21,
+          "ref_price": 59.20000076293945
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL INTU",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "INTU",
+          "side": "SELL",
+          "qty": 4,
+          "ref_price": 270.5400085449219
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL IP",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "IP",
+          "side": "SELL",
+          "qty": 45,
+          "ref_price": 33.400001525878906
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL J",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "J",
+          "side": "BUY",
+          "qty": 9,
+          "ref_price": 144.66000366210938
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL LITE",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "LITE",
+          "side": "SELL SHORT",
+          "qty": 2,
+          "ref_price": 550.739990234375
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL MDT",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MDT",
+          "side": "BUY",
+          "qty": 13,
+          "ref_price": 94.73999786376953
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL MNST",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MNST",
+          "side": "BUY",
+          "qty": 30,
+          "ref_price": 42.369998931884766
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL MRNA",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MRNA",
+          "side": "SELL SHORT",
+          "qty": 5,
+          "ref_price": 243.8000030517578
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL MRVL",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MRVL",
+          "side": "SELL SHORT",
+          "qty": 9,
+          "ref_price": 144.92999267578125
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL NKE",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "NKE",
+          "side": "SELL",
+          "qty": 38,
+          "ref_price": 36.27000045776367
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL PANW",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "PANW",
+          "side": "BUY TO COVER",
+          "qty": 3,
+          "ref_price": 403.9599914550781
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL SJM",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "SJM",
+          "side": "BUY",
+          "qty": 10,
+          "ref_price": 130.4600067138672
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL STX",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "STX",
+          "side": "SELL SHORT",
+          "qty": 2,
+          "ref_price": 563.5900268554688
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL TJX",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "TJX",
+          "side": "BUY TO COVER",
+          "qty": 9,
+          "ref_price": 138.75
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL TSLA",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "TSLA",
+          "side": "SELL SHORT",
+          "qty": 3,
+          "ref_price": 413.7300109863281
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL TSN",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "TSN",
+          "side": "BUY",
+          "qty": 20,
+          "ref_price": 62.79999923706055
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL UNH",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "UNH",
+          "side": "SELL",
+          "qty": 3,
+          "ref_price": 355.1300048828125
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL WSM",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "WSM",
+          "side": "SELL",
+          "qty": 6,
+          "ref_price": 206.69000244140625
+        }
+      ]
+    },
+    {
+      "pair": "REVERSAL WST",
+      "event": "rebalance",
+      "signal_date": "2026-11-30",
+      "execute_on": "2026-12-01",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "WST",
+          "side": "BUY",
+          "qty": 3,
+          "ref_price": 370.7699890136719
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -2045,6 +2555,244 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "down 15.8% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL AKAM",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL AXON",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 25.9% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL BE",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 35.1% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL BF-B",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 5.4% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL CNC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL CRM",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL EBAY",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 5.4% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL ELV",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL FDXF",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL FIX",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL FTNT",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL GIS",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 3.8% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL GNRC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL HRL",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 5.4% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL HUM",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL INTC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL INTU",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL IP",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL J",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 4.0% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL LITE",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 19.6% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL MDT",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 5.2% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL MNST",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 3.0% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL MRNA",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 25.0% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL MRVL",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 18.5% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL NKE",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL PANW",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL SJM",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 2.4% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL STX",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 23.3% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL TJX",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL TSLA",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 19.6% over the past week: among the 10 best of 501, short for a pullback"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL TSN",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 3.6% over the past week: among the 10 worst of 501, long for a bounce"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL UNH",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL WSM",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-11-30",
+      "pair": "REVERSAL WST",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 5.0% over the past week: among the 10 worst of 501, long for a bounce"
     }
   ],
   "equity": [
@@ -2157,6 +2905,16 @@
       "gross": 25082.600090026855,
       "margin": 12541.300045013428,
       "free": 14251.519131004716
+    },
+    {
+      "date": "2026-11-30",
+      "cash": 25600.113024019134,
+      "unrealised": 633.6599464416504,
+      "equity": 26233.772970460785,
+      "open": 20,
+      "gross": 24748.319980621338,
+      "margin": 12374.159990310669,
+      "free": 13859.612980150116
     }
   ]
 }
