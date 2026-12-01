@@ -1,72 +1,72 @@
 {
-  "cash": 25732.544477720658,
+  "cash": 24873.68002159529,
   "starting_cash": 25000.0,
   "holdings": {
-    "APP": -3,
-    "APTV": -32,
+    "APP": -2,
     "BSX": -28,
-    "CHTR": -9,
     "CSGP": -41,
     "DELL": 3,
     "FICO": -1,
     "HPE": 24,
-    "INTC": 20,
     "INTU": -3,
     "LITE": 2,
     "MRNA": 5,
-    "MRVL": 7,
     "MU": 1,
-    "PNR": -18,
     "PODD": -8,
     "SKYD": -164,
-    "SNDK": 8,
+    "SNDK": 13,
     "STX": 2,
-    "VLO": 3
+    "VLO": 3,
+    "AMD": 2,
+    "COIN": -11,
+    "LVS": -32,
+    "MPC": 3,
+    "RDDT": -12
   },
-  "last_rebalance": "2026-11-12",
+  "last_rebalance": "2026-12-01",
   "last_prices": {
-    "APP": 408.8999938964844,
-    "APTV": 37.709999084472656,
-    "BSX": 44.79999923706055,
-    "CHTR": 150.22999572753906,
-    "CSGP": 33.34000015258789,
-    "DELL": 328.3999938964844,
-    "FICO": 707.1900024414062,
-    "HPE": 44.650001525878906,
-    "INTC": 59.20000076293945,
-    "INTU": 270.5400085449219,
-    "LITE": 550.739990234375,
-    "MRNA": 243.8000030517578,
-    "MRVL": 144.92999267578125,
-    "MU": 690.4600219726562,
-    "PNR": 71.62000274658203,
-    "PODD": 137.7899932861328,
-    "SKYD": 6.539999961853027,
-    "SNDK": 94.3949966430664,
-    "STX": 563.5900268554688,
-    "VLO": 339.6499938964844
+    "APP": 427.82000732421875,
+    "BSX": 44.31999969482422,
+    "CSGP": 32.11000061035156,
+    "DELL": 353.010009765625,
+    "FICO": 695.3099975585938,
+    "HPE": 46.66999816894531,
+    "INTU": 273.7200012207031,
+    "LITE": 580.3499755859375,
+    "MRNA": 238.52999877929688,
+    "MU": 731.5800170898438,
+    "PODD": 137.1699981689453,
+    "SKYD": 6.570000171661377,
+    "SNDK": 93.87000274658203,
+    "STX": 593.6500244140625,
+    "VLO": 351.42999267578125,
+    "AMD": 463.70001220703125,
+    "COIN": 109.58999633789062,
+    "LVS": 37.86000061035156,
+    "MPC": 379.8599853515625,
+    "RDDT": 98.80000305175781
   },
   "price_dates": {
-    "APP": "2026-11-30",
-    "APTV": "2026-11-30",
-    "BSX": "2026-11-30",
-    "CHTR": "2026-11-30",
-    "CSGP": "2026-11-30",
-    "DELL": "2026-11-30",
-    "FICO": "2026-11-30",
-    "HPE": "2026-11-30",
-    "INTC": "2026-11-30",
-    "INTU": "2026-11-30",
-    "LITE": "2026-11-30",
-    "MRNA": "2026-11-30",
-    "MRVL": "2026-11-30",
-    "MU": "2026-11-30",
-    "PNR": "2026-11-30",
-    "PODD": "2026-11-30",
-    "SKYD": "2026-11-30",
-    "SNDK": "2026-11-30",
-    "STX": "2026-11-30",
-    "VLO": "2026-11-30"
+    "APP": "2026-12-01",
+    "BSX": "2026-12-01",
+    "CSGP": "2026-12-01",
+    "DELL": "2026-12-01",
+    "FICO": "2026-12-01",
+    "HPE": "2026-12-01",
+    "INTU": "2026-12-01",
+    "LITE": "2026-12-01",
+    "MRNA": "2026-12-01",
+    "MU": "2026-12-01",
+    "PODD": "2026-12-01",
+    "SKYD": "2026-12-01",
+    "SNDK": "2026-12-01",
+    "STX": "2026-12-01",
+    "VLO": "2026-12-01",
+    "AMD": "2026-12-01",
+    "COIN": "2026-12-01",
+    "LVS": "2026-12-01",
+    "MPC": "2026-12-01",
+    "RDDT": "2026-12-01"
   },
   "orders": [
     {
@@ -368,6 +368,186 @@
           "ref_price": 374.95001220703125
         }
       ]
+    },
+    {
+      "pair": "MOMENTUM AMD",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "AMD",
+          "side": "BUY",
+          "qty": 2,
+          "ref_price": 463.70001220703125
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM APP",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "APP",
+          "side": "BUY TO COVER",
+          "qty": 1,
+          "ref_price": 427.82000732421875
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM APTV",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "APTV",
+          "side": "BUY TO COVER",
+          "qty": 32,
+          "ref_price": 38.310001373291016
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM CHTR",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "CHTR",
+          "side": "BUY TO COVER",
+          "qty": 9,
+          "ref_price": 146.86000061035156
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM COIN",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "COIN",
+          "side": "SELL SHORT",
+          "qty": 11,
+          "ref_price": 109.58999633789062
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM INTC",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "INTC",
+          "side": "SELL",
+          "qty": 20,
+          "ref_price": 62.540000915527344
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM LVS",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "LVS",
+          "side": "SELL SHORT",
+          "qty": 32,
+          "ref_price": 37.86000061035156
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM MPC",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MPC",
+          "side": "BUY",
+          "qty": 3,
+          "ref_price": 379.8599853515625
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM MRVL",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MRVL",
+          "side": "SELL",
+          "qty": 7,
+          "ref_price": 153.6699981689453
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM PNR",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "PNR",
+          "side": "BUY TO COVER",
+          "qty": 18,
+          "ref_price": 70.54000091552734
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM RDDT",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "RDDT",
+          "side": "SELL SHORT",
+          "qty": 12,
+          "ref_price": 98.80000305175781
+        }
+      ]
+    },
+    {
+      "pair": "MOMENTUM SNDK",
+      "event": "rebalance",
+      "signal_date": "2026-12-01",
+      "execute_on": "2026-12-02",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "SNDK",
+          "side": "BUY",
+          "qty": 5,
+          "ref_price": 93.87000274658203
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -511,6 +691,90 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "up 159.6% over the 12 months to a month ago: among the 10 best of 499, long"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM AMD",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 132.1% over the 12 months to a month ago: among the 10 best of 499, long"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM APP",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 61.9% over the 12 months to a month ago: among the 10 worst of 499, short"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM APTV",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM CHTR",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM COIN",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 47.4% over the 12 months to a month ago: among the 10 worst of 499, short"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM INTC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM LVS",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 44.8% over the 12 months to a month ago: among the 10 worst of 499, short"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM MPC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 132.2% over the 12 months to a month ago: among the 10 best of 499, long"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM MRVL",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM PNR",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM RDDT",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "down 57.6% over the 12 months to a month ago: among the 10 worst of 499, short"
+    },
+    {
+      "date": "2026-12-01",
+      "pair": "MOMENTUM SNDK",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "up 412.7% over the 12 months to a month ago: among the 10 best of 499, long"
     }
   ],
   "equity": [
@@ -633,6 +897,16 @@
       "gross": 21557.219924926758,
       "margin": 10778.609962463379,
       "free": 13731.794607420365
+    },
+    {
+      "date": "2026-12-01",
+      "cash": 24873.68002159529,
+      "unrealised": 85.88992881774902,
+      "equity": 24959.56995041304,
+      "open": 20,
+      "gross": 21499.950052261353,
+      "margin": 10749.975026130676,
+      "free": 14209.594924282363
     }
   ]
 }
