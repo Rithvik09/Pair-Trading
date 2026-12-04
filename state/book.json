@@ -1,5 +1,5 @@
 {
-  "cash": 108504.55999294089,
+  "cash": 108561.76663984107,
   "starting_cash": 100000.0,
   "blocked": [],
   "positions": {
@@ -62,22 +62,6 @@
       "x_shares": 18,
       "beta": 0.8144779864394681,
       "entry_z": 2.0075106631981687,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0025,
-      "borrow_fee_x": 0.0
-    },
-    "IESC/EME": {
-      "y": "IESC",
-      "x": "EME",
-      "side": "short_spread",
-      "entry_date": "2026-11-19",
-      "entry_y": 166.89999389648438,
-      "entry_x": 636.0800170898438,
-      "y_shares": -15,
-      "x_shares": 11,
-      "beta": 2.780421414317638,
-      "entry_z": 2.040666558430229,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0025,
@@ -158,6 +142,38 @@
       "x_shares": 4,
       "beta": 0.16310905269083933,
       "entry_z": 2.1860041688562837,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0
+    },
+    "RF/FIBK": {
+      "y": "RF",
+      "x": "FIBK",
+      "side": "short_spread",
+      "entry_date": "2026-12-03",
+      "entry_y": 26.5,
+      "entry_x": 34.400001525878906,
+      "y_shares": -175,
+      "x_shares": 155,
+      "beta": 1.152212536884347,
+      "entry_z": 2.3480340987198014,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0
+    },
+    "ENTG/ICHR": {
+      "y": "ENTG",
+      "x": "ICHR",
+      "side": "short_spread",
+      "entry_date": "2026-12-03",
+      "entry_y": 170.77999877929688,
+      "entry_x": 29.040000915527344,
+      "y_shares": -55,
+      "x_shares": 18,
+      "beta": 0.05702791560367766,
+      "entry_z": 2.2093823828775334,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0025,
@@ -934,50 +950,72 @@
       "borrow": 0.0503125,
       "pnl": 93.49945404052734,
       "reason": "converged"
+    },
+    {
+      "y": "IESC",
+      "x": "EME",
+      "side": "short_spread",
+      "entry_date": "2026-11-19",
+      "entry_y": 166.89999389648438,
+      "entry_x": 636.0800170898438,
+      "y_shares": -15,
+      "x_shares": 11,
+      "beta": 2.780421414317638,
+      "entry_z": 2.040666558430229,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0,
+      "exit_date": "2026-12-03",
+      "exit_y": 203.25,
+      "exit_x": 691.780029296875,
+      "borrow": 0.24339582443237306,
+      "pnl": 57.206646900177,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-02",
-    "SW/PKG": "2026-12-02",
+    "MTD/TMO": "2026-12-03",
+    "SW/PKG": "2026-12-03",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-02",
-    "MTDR/OXY": "2026-12-02",
-    "LKFN/RNST": "2026-12-02",
-    "BANC/FIBK": "2026-12-02",
-    "RF/FIBK": "2026-12-02",
-    "KRG/PECO": "2026-12-02",
-    "TALO/COP": "2026-12-02",
-    "ALL/THG": "2026-12-02",
-    "SHO/APLE": "2026-12-02",
-    "IESC/STRL": "2026-12-02",
-    "MTDR/CHRD": "2026-12-02",
-    "KNX/JBHT": "2026-12-02",
-    "REG/IVT": "2026-12-02",
-    "ENTG/ICHR": "2026-12-02",
-    "SPG/IVT": "2026-12-02",
-    "D/AEE": "2026-12-02",
-    "MSCI/SPGI": "2026-12-02",
-    "KKR/BX": "2026-12-02",
-    "PDFS/COHU": "2026-12-02",
-    "FELE/LECO": "2026-12-02",
-    "RES/LBRT": "2026-12-02",
-    "VMRK/CPT": "2026-12-02",
-    "RHP/APLE": "2026-12-02",
-    "FLS/PH": "2026-12-02",
-    "PENN/CZR": "2026-12-02",
-    "IESC/EME": "2026-12-02",
-    "FDS/MORN": "2026-12-02",
-    "TRNO/EGP": "2026-12-02",
-    "RES/HAL": "2026-12-02",
-    "CWT/MSEX": "2026-12-02",
-    "TRNO/FR": "2026-12-02",
-    "PWR/STRL": "2026-12-02",
-    "YETI/BC": "2026-12-02",
-    "RL/TPR": "2026-12-02",
-    "ITW/LECO": "2026-12-02",
-    "AMP/CRBG": "2026-12-02",
-    "SSD/WMS": "2026-12-02"
+    "PPL/DUK": "2026-12-03",
+    "MTDR/OXY": "2026-12-03",
+    "LKFN/RNST": "2026-12-03",
+    "BANC/FIBK": "2026-12-03",
+    "RF/FIBK": "2026-12-03",
+    "KRG/PECO": "2026-12-03",
+    "TALO/COP": "2026-12-03",
+    "ALL/THG": "2026-12-03",
+    "SHO/APLE": "2026-12-03",
+    "IESC/STRL": "2026-12-03",
+    "MTDR/CHRD": "2026-12-03",
+    "KNX/JBHT": "2026-12-03",
+    "REG/IVT": "2026-12-03",
+    "ENTG/ICHR": "2026-12-03",
+    "SPG/IVT": "2026-12-03",
+    "D/AEE": "2026-12-03",
+    "MSCI/SPGI": "2026-12-03",
+    "KKR/BX": "2026-12-03",
+    "PDFS/COHU": "2026-12-03",
+    "FELE/LECO": "2026-12-03",
+    "RES/LBRT": "2026-12-03",
+    "VMRK/CPT": "2026-12-03",
+    "RHP/APLE": "2026-12-03",
+    "FLS/PH": "2026-12-03",
+    "PENN/CZR": "2026-12-03",
+    "IESC/EME": "2026-12-03",
+    "FDS/MORN": "2026-12-03",
+    "TRNO/EGP": "2026-12-03",
+    "RES/HAL": "2026-12-03",
+    "CWT/MSEX": "2026-12-03",
+    "TRNO/FR": "2026-12-03",
+    "PWR/STRL": "2026-12-03",
+    "YETI/BC": "2026-12-03",
+    "RL/TPR": "2026-12-03",
+    "ITW/LECO": "2026-12-03",
+    "AMP/CRBG": "2026-12-03",
+    "SSD/WMS": "2026-12-03"
   },
   "orders": [
     {
@@ -2659,6 +2697,69 @@
           "ref_price": 327.6300048828125
         }
       ]
+    },
+    {
+      "pair": "RF/FIBK",
+      "event": "open short_spread",
+      "signal_date": "2026-12-03",
+      "execute_on": "2026-12-04",
+      "z": 2.3480340987198014,
+      "legs": [
+        {
+          "ticker": "RF",
+          "side": "SELL SHORT",
+          "qty": 175,
+          "ref_price": 26.5
+        },
+        {
+          "ticker": "FIBK",
+          "side": "BUY",
+          "qty": 155,
+          "ref_price": 34.400001525878906
+        }
+      ]
+    },
+    {
+      "pair": "ENTG/ICHR",
+      "event": "open short_spread",
+      "signal_date": "2026-12-03",
+      "execute_on": "2026-12-04",
+      "z": 2.2093823828775334,
+      "legs": [
+        {
+          "ticker": "ENTG",
+          "side": "SELL SHORT",
+          "qty": 55,
+          "ref_price": 170.77999877929688
+        },
+        {
+          "ticker": "ICHR",
+          "side": "BUY",
+          "qty": 18,
+          "ref_price": 29.040000915527344
+        }
+      ]
+    },
+    {
+      "pair": "IESC/EME",
+      "event": "close",
+      "signal_date": "2026-12-03",
+      "execute_on": "2026-12-04",
+      "z": 0.3831304525660702,
+      "legs": [
+        {
+          "ticker": "IESC",
+          "side": "BUY TO COVER",
+          "qty": 15,
+          "ref_price": 203.25
+        },
+        {
+          "ticker": "EME",
+          "side": "SELL",
+          "qty": 11,
+          "ref_price": 691.780029296875
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -3215,6 +3316,27 @@
       "action": "open short_spread",
       "z": 2.1860041688562837,
       "reason": "z +2.19 \u2265 +2.0: PWR ran ahead of STRL, so short PWR / buy STRL (hedge ratio 0.16)"
+    },
+    {
+      "date": "2026-12-03",
+      "pair": "RF/FIBK",
+      "action": "open short_spread",
+      "z": 2.3480340987198014,
+      "reason": "z +2.35 \u2265 +2.0: RF ran ahead of FIBK, so short RF / buy FIBK (hedge ratio 1.15)"
+    },
+    {
+      "date": "2026-12-03",
+      "pair": "ENTG/ICHR",
+      "action": "open short_spread",
+      "z": 2.2093823828775334,
+      "reason": "z +2.21 \u2265 +2.0: ENTG ran ahead of ICHR, so short ENTG / buy ICHR (hedge ratio 0.06)"
+    },
+    {
+      "date": "2026-12-03",
+      "pair": "IESC/EME",
+      "action": "close",
+      "z": 0.3831304525660702,
+      "reason": "z +0.38 back within \u00b10.5: the spread converged, take the profit"
     }
   ],
   "equity": [
@@ -3477,6 +3599,16 @@
       "gross": 100199.07987594604,
       "margin": 50099.53993797302,
       "free": 56929.80094349779
+    },
+    {
+      "date": "2026-12-03",
+      "cash": 108561.76663984107,
+      "unrealised": -1317.9924348925883,
+      "equity": 107243.77420494848,
+      "open": 11,
+      "gross": 109331.94073104858,
+      "margin": 54665.97036552429,
+      "free": 52577.80383942419
     }
   ]
 }
