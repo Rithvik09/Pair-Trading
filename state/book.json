@@ -1,5 +1,5 @@
 {
-  "cash": 108944.82051905968,
+  "cash": 110168.82442049362,
   "starting_cash": 100000.0,
   "blocked": [],
   "positions": {
@@ -89,7 +89,7 @@
       "side": "short_spread",
       "entry_date": "2026-12-02",
       "entry_y": 69.27095031738281,
-      "entry_x": 114.66000366210938,
+      "entry_x": 113.90106201171875,
       "y_shares": -74,
       "x_shares": 41,
       "beta": 0.916675025900365,
@@ -115,22 +115,6 @@
       "borrow_fee_y": 0.0025,
       "borrow_fee_x": 0.0
     },
-    "ENTG/ICHR": {
-      "y": "ENTG",
-      "x": "ICHR",
-      "side": "short_spread",
-      "entry_date": "2026-12-03",
-      "entry_y": 170.77999877929688,
-      "entry_x": 29.040000915527344,
-      "y_shares": -55,
-      "x_shares": 18,
-      "beta": 0.05702791560367766,
-      "entry_z": 2.2093823828775334,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0025,
-      "borrow_fee_x": 0.0
-    },
     "LKFN/RNST": {
       "y": "LKFN",
       "x": "RNST",
@@ -142,6 +126,38 @@
       "x_shares": -84,
       "beta": 0.45818847327802287,
       "entry_z": -2.7246825828805927,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "KNX/JBHT": {
+      "y": "KNX",
+      "x": "JBHT",
+      "side": "long_spread",
+      "entry_date": "2026-12-08",
+      "entry_y": 61.349998474121094,
+      "entry_x": 232.4600067138672,
+      "y_shares": 94,
+      "x_shares": -18,
+      "beta": 0.7200989395609698,
+      "entry_z": -2.2003643233083086,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "TRNO/EGP": {
+      "y": "TRNO",
+      "x": "EGP",
+      "side": "long_spread",
+      "entry_date": "2026-12-08",
+      "entry_y": 64.0999984741211,
+      "entry_x": 198.0,
+      "y_shares": 75,
+      "x_shares": -26,
+      "beta": 1.063295324552769,
+      "entry_z": -2.1533243079272286,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0,
@@ -1006,50 +1022,72 @@
       "borrow": 0.2832291666666667,
       "pnl": 493.5967757161458,
       "reason": "converged"
+    },
+    {
+      "y": "ENTG",
+      "x": "ICHR",
+      "side": "short_spread",
+      "entry_date": "2026-12-03",
+      "entry_y": 170.77999877929688,
+      "entry_x": 29.040000915527344,
+      "y_shares": -55,
+      "x_shares": 18,
+      "beta": 0.05702791560367766,
+      "entry_z": 2.2093823828775334,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0,
+      "exit_date": "2026-12-08",
+      "exit_y": 147.30999755859375,
+      "exit_x": 25.899999618530273,
+      "borrow": 0.3261423587799072,
+      "pnl": 1224.0039014339447,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-07",
-    "SW/PKG": "2026-12-07",
+    "MTD/TMO": "2026-12-08",
+    "SW/PKG": "2026-12-08",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-07",
-    "MTDR/OXY": "2026-12-07",
-    "LKFN/RNST": "2026-12-07",
-    "BANC/FIBK": "2026-12-07",
-    "RF/FIBK": "2026-12-07",
-    "KRG/PECO": "2026-12-07",
-    "TALO/COP": "2026-12-07",
-    "ALL/THG": "2026-12-07",
-    "SHO/APLE": "2026-12-07",
-    "IESC/STRL": "2026-12-07",
-    "MTDR/CHRD": "2026-12-07",
-    "KNX/JBHT": "2026-12-07",
-    "REG/IVT": "2026-12-07",
-    "ENTG/ICHR": "2026-12-07",
-    "SPG/IVT": "2026-12-07",
-    "D/AEE": "2026-12-07",
-    "MSCI/SPGI": "2026-12-07",
-    "KKR/BX": "2026-12-07",
-    "PDFS/COHU": "2026-12-07",
-    "FELE/LECO": "2026-12-07",
-    "RES/LBRT": "2026-12-07",
-    "VMRK/CPT": "2026-12-07",
-    "RHP/APLE": "2026-12-07",
-    "FLS/PH": "2026-12-07",
-    "PENN/CZR": "2026-12-07",
-    "IESC/EME": "2026-12-07",
-    "FDS/MORN": "2026-12-07",
-    "TRNO/EGP": "2026-12-07",
-    "RES/HAL": "2026-12-07",
-    "CWT/MSEX": "2026-12-07",
-    "TRNO/FR": "2026-12-07",
-    "PWR/STRL": "2026-12-07",
-    "YETI/BC": "2026-12-07",
-    "RL/TPR": "2026-12-07",
-    "ITW/LECO": "2026-12-07",
-    "AMP/CRBG": "2026-12-07",
-    "SSD/WMS": "2026-12-07"
+    "PPL/DUK": "2026-12-08",
+    "MTDR/OXY": "2026-12-08",
+    "LKFN/RNST": "2026-12-08",
+    "BANC/FIBK": "2026-12-08",
+    "RF/FIBK": "2026-12-08",
+    "KRG/PECO": "2026-12-08",
+    "TALO/COP": "2026-12-08",
+    "ALL/THG": "2026-12-08",
+    "SHO/APLE": "2026-12-08",
+    "IESC/STRL": "2026-12-08",
+    "MTDR/CHRD": "2026-12-08",
+    "KNX/JBHT": "2026-12-08",
+    "REG/IVT": "2026-12-08",
+    "ENTG/ICHR": "2026-12-08",
+    "SPG/IVT": "2026-12-08",
+    "D/AEE": "2026-12-08",
+    "MSCI/SPGI": "2026-12-08",
+    "KKR/BX": "2026-12-08",
+    "PDFS/COHU": "2026-12-08",
+    "FELE/LECO": "2026-12-08",
+    "RES/LBRT": "2026-12-08",
+    "VMRK/CPT": "2026-12-08",
+    "RHP/APLE": "2026-12-08",
+    "FLS/PH": "2026-12-08",
+    "PENN/CZR": "2026-12-08",
+    "IESC/EME": "2026-12-08",
+    "FDS/MORN": "2026-12-08",
+    "TRNO/EGP": "2026-12-08",
+    "RES/HAL": "2026-12-08",
+    "CWT/MSEX": "2026-12-08",
+    "TRNO/FR": "2026-12-08",
+    "PWR/STRL": "2026-12-08",
+    "YETI/BC": "2026-12-08",
+    "RL/TPR": "2026-12-08",
+    "ITW/LECO": "2026-12-08",
+    "AMP/CRBG": "2026-12-08",
+    "SSD/WMS": "2026-12-08"
   },
   "orders": [
     {
@@ -2878,6 +2916,69 @@
           "ref_price": 282.4200134277344
         }
       ]
+    },
+    {
+      "pair": "KNX/JBHT",
+      "event": "open long_spread",
+      "signal_date": "2026-12-08",
+      "execute_on": "2026-12-09",
+      "z": -2.2003643233083086,
+      "legs": [
+        {
+          "ticker": "KNX",
+          "side": "BUY",
+          "qty": 94,
+          "ref_price": 61.349998474121094
+        },
+        {
+          "ticker": "JBHT",
+          "side": "SELL SHORT",
+          "qty": 18,
+          "ref_price": 232.4600067138672
+        }
+      ]
+    },
+    {
+      "pair": "ENTG/ICHR",
+      "event": "close",
+      "signal_date": "2026-12-08",
+      "execute_on": "2026-12-09",
+      "z": 0.026242742652230477,
+      "legs": [
+        {
+          "ticker": "ENTG",
+          "side": "BUY TO COVER",
+          "qty": 55,
+          "ref_price": 147.30999755859375
+        },
+        {
+          "ticker": "ICHR",
+          "side": "SELL",
+          "qty": 18,
+          "ref_price": 25.899999618530273
+        }
+      ]
+    },
+    {
+      "pair": "TRNO/EGP",
+      "event": "open long_spread",
+      "signal_date": "2026-12-08",
+      "execute_on": "2026-12-09",
+      "z": -2.1533243079272286,
+      "legs": [
+        {
+          "ticker": "TRNO",
+          "side": "BUY",
+          "qty": 75,
+          "ref_price": 64.0999984741211
+        },
+        {
+          "ticker": "EGP",
+          "side": "SELL SHORT",
+          "qty": 26,
+          "ref_price": 198.0
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -3483,6 +3584,27 @@
       "action": "close",
       "z": 0.47777003019235126,
       "reason": "z +0.48 back within \u00b10.5: the spread converged, take the profit"
+    },
+    {
+      "date": "2026-12-08",
+      "pair": "KNX/JBHT",
+      "action": "open long_spread",
+      "z": -2.2003643233083086,
+      "reason": "z -2.20 \u2264 -2.0: KNX fell behind JBHT, so buy KNX / short JBHT (hedge ratio 0.72)"
+    },
+    {
+      "date": "2026-12-08",
+      "pair": "ENTG/ICHR",
+      "action": "close",
+      "z": 0.026242742652230477,
+      "reason": "z +0.03 back within \u00b10.5: the spread converged, take the profit"
+    },
+    {
+      "date": "2026-12-08",
+      "pair": "TRNO/EGP",
+      "action": "open long_spread",
+      "z": -2.1533243079272286,
+      "reason": "z -2.15 \u2264 -2.0: TRNO fell behind EGP, so buy TRNO / short EGP (hedge ratio 1.06)"
     }
   ],
   "equity": [
@@ -3775,6 +3897,16 @@
       "gross": 87271.96002960205,
       "margin": 43635.980014801025,
       "free": 65066.66226427541
+    },
+    {
+      "date": "2026-12-08",
+      "cash": 110168.82442049362,
+      "unrealised": -1024.9295059257083,
+      "equity": 109143.8949145679,
+      "open": 10,
+      "gross": 98217.88023757935,
+      "margin": 49108.94011878967,
+      "free": 60034.954795778234
     }
   ]
 }
