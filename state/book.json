@@ -162,6 +162,22 @@
       "costs": 5.0,
       "borrow_fee_y": 0.0,
       "borrow_fee_x": 0.0025
+    },
+    "BANC/FIBK": {
+      "y": "BANC",
+      "x": "FIBK",
+      "side": "short_spread",
+      "entry_date": "2026-12-09",
+      "entry_y": 15.359999656677246,
+      "entry_x": 33.40999984741211,
+      "y_shares": -250,
+      "x_shares": 184,
+      "beta": 1.6007927754767008,
+      "entry_z": 2.2116599729316784,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0
     }
   },
   "closed": [
@@ -1047,47 +1063,47 @@
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-08",
-    "SW/PKG": "2026-12-08",
+    "MTD/TMO": "2026-12-09",
+    "SW/PKG": "2026-12-09",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-08",
-    "MTDR/OXY": "2026-12-08",
-    "LKFN/RNST": "2026-12-08",
-    "BANC/FIBK": "2026-12-08",
-    "RF/FIBK": "2026-12-08",
-    "KRG/PECO": "2026-12-08",
-    "TALO/COP": "2026-12-08",
-    "ALL/THG": "2026-12-08",
-    "SHO/APLE": "2026-12-08",
-    "IESC/STRL": "2026-12-08",
-    "MTDR/CHRD": "2026-12-08",
-    "KNX/JBHT": "2026-12-08",
-    "REG/IVT": "2026-12-08",
-    "ENTG/ICHR": "2026-12-08",
-    "SPG/IVT": "2026-12-08",
-    "D/AEE": "2026-12-08",
-    "MSCI/SPGI": "2026-12-08",
-    "KKR/BX": "2026-12-08",
-    "PDFS/COHU": "2026-12-08",
-    "FELE/LECO": "2026-12-08",
-    "RES/LBRT": "2026-12-08",
-    "VMRK/CPT": "2026-12-08",
-    "RHP/APLE": "2026-12-08",
-    "FLS/PH": "2026-12-08",
-    "PENN/CZR": "2026-12-08",
-    "IESC/EME": "2026-12-08",
-    "FDS/MORN": "2026-12-08",
-    "TRNO/EGP": "2026-12-08",
-    "RES/HAL": "2026-12-08",
-    "CWT/MSEX": "2026-12-08",
-    "TRNO/FR": "2026-12-08",
-    "PWR/STRL": "2026-12-08",
-    "YETI/BC": "2026-12-08",
-    "RL/TPR": "2026-12-08",
-    "ITW/LECO": "2026-12-08",
-    "AMP/CRBG": "2026-12-08",
-    "SSD/WMS": "2026-12-08"
+    "PPL/DUK": "2026-12-09",
+    "MTDR/OXY": "2026-12-09",
+    "LKFN/RNST": "2026-12-09",
+    "BANC/FIBK": "2026-12-09",
+    "RF/FIBK": "2026-12-09",
+    "KRG/PECO": "2026-12-09",
+    "TALO/COP": "2026-12-09",
+    "ALL/THG": "2026-12-09",
+    "SHO/APLE": "2026-12-09",
+    "IESC/STRL": "2026-12-09",
+    "MTDR/CHRD": "2026-12-09",
+    "KNX/JBHT": "2026-12-09",
+    "REG/IVT": "2026-12-09",
+    "ENTG/ICHR": "2026-12-09",
+    "SPG/IVT": "2026-12-09",
+    "D/AEE": "2026-12-09",
+    "MSCI/SPGI": "2026-12-09",
+    "KKR/BX": "2026-12-09",
+    "PDFS/COHU": "2026-12-09",
+    "FELE/LECO": "2026-12-09",
+    "RES/LBRT": "2026-12-09",
+    "VMRK/CPT": "2026-12-09",
+    "RHP/APLE": "2026-12-09",
+    "FLS/PH": "2026-12-09",
+    "PENN/CZR": "2026-12-09",
+    "IESC/EME": "2026-12-09",
+    "FDS/MORN": "2026-12-09",
+    "TRNO/EGP": "2026-12-09",
+    "RES/HAL": "2026-12-09",
+    "CWT/MSEX": "2026-12-09",
+    "TRNO/FR": "2026-12-09",
+    "PWR/STRL": "2026-12-09",
+    "YETI/BC": "2026-12-09",
+    "RL/TPR": "2026-12-09",
+    "ITW/LECO": "2026-12-09",
+    "AMP/CRBG": "2026-12-09",
+    "SSD/WMS": "2026-12-09"
   },
   "orders": [
     {
@@ -2979,6 +2995,27 @@
           "ref_price": 198.0
         }
       ]
+    },
+    {
+      "pair": "BANC/FIBK",
+      "event": "open short_spread",
+      "signal_date": "2026-12-09",
+      "execute_on": "2026-12-10",
+      "z": 2.2116599729316784,
+      "legs": [
+        {
+          "ticker": "BANC",
+          "side": "SELL SHORT",
+          "qty": 250,
+          "ref_price": 15.359999656677246
+        },
+        {
+          "ticker": "FIBK",
+          "side": "BUY",
+          "qty": 184,
+          "ref_price": 33.40999984741211
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -3605,6 +3642,13 @@
       "action": "open long_spread",
       "z": -2.1533243079272286,
       "reason": "z -2.15 \u2264 -2.0: TRNO fell behind EGP, so buy TRNO / short EGP (hedge ratio 1.06)"
+    },
+    {
+      "date": "2026-12-09",
+      "pair": "BANC/FIBK",
+      "action": "open short_spread",
+      "z": 2.2116599729316784,
+      "reason": "z +2.21 \u2265 +2.0: BANC ran ahead of FIBK, so short BANC / buy FIBK (hedge ratio 1.60)"
     }
   ],
   "equity": [
@@ -3907,6 +3951,16 @@
       "gross": 98217.88023757935,
       "margin": 49108.94011878967,
       "free": 60034.954795778234
+    },
+    {
+      "date": "2026-12-09",
+      "cash": 110168.82442049362,
+      "unrealised": -804.1531359409757,
+      "equity": 109364.67128455265,
+      "open": 11,
+      "gross": 108109.88984298706,
+      "margin": 54054.94492149353,
+      "free": 55309.72636305912
     }
   ]
 }
