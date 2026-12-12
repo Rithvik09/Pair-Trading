@@ -1,5 +1,5 @@
 {
-  "cash": 110228.98666903387,
+  "cash": 110335.21309969792,
   "starting_cash": 100000.0,
   "blocked": [],
   "positions": {
@@ -66,22 +66,6 @@
       "costs": 5.0,
       "borrow_fee_y": 0.0025,
       "borrow_fee_x": 0.0
-    },
-    "MTD/TMO": {
-      "y": "MTD",
-      "x": "TMO",
-      "side": "long_spread",
-      "entry_date": "2026-12-02",
-      "entry_y": 1692.97998046875,
-      "entry_x": 702.5,
-      "y_shares": 3,
-      "x_shares": -6,
-      "beta": 0.8978026457770982,
-      "entry_z": -2.681870427527135,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0,
-      "borrow_fee_x": 0.0025
     },
     "RF/FIBK": {
       "y": "RF",
@@ -190,6 +174,70 @@
       "x_shares": -15,
       "beta": 0.2222557958657571,
       "entry_z": -2.2877414020774016,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "PPL/DUK": {
+      "y": "PPL",
+      "x": "DUK",
+      "side": "long_spread",
+      "entry_date": "2026-12-11",
+      "entry_y": 32.779998779296875,
+      "entry_x": 126.8499984741211,
+      "y_shares": 197,
+      "x_shares": -27,
+      "beta": 0.5453568029233229,
+      "entry_z": -2.8348424539781223,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "MTDR/OXY": {
+      "y": "MTDR",
+      "x": "OXY",
+      "side": "long_spread",
+      "entry_date": "2026-12-11",
+      "entry_y": 42.61000061035156,
+      "entry_x": 50.11000061035156,
+      "y_shares": 120,
+      "x_shares": -97,
+      "beta": 0.9493777065283654,
+      "entry_z": -2.6425539621673773,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "TALO/COP": {
+      "y": "TALO",
+      "x": "COP",
+      "side": "long_spread",
+      "entry_date": "2026-12-11",
+      "entry_y": 13.359999656677246,
+      "entry_x": 128.3699951171875,
+      "y_shares": 435,
+      "x_shares": -32,
+      "beta": 0.7174687277579156,
+      "entry_z": -2.438618974262913,
+      "notional": 10000.0,
+      "costs": 5.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025
+    },
+    "AMP/CRBG": {
+      "y": "AMP",
+      "x": "CRBG",
+      "side": "long_spread",
+      "entry_date": "2026-12-11",
+      "entry_y": 466.8399963378906,
+      "entry_x": 30.15999984741211,
+      "y_shares": 18,
+      "x_shares": -45,
+      "beta": 0.15996555531528958,
+      "entry_z": -2.4926909608318084,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0,
@@ -1098,50 +1146,72 @@
       "borrow": 0.28478057352701824,
       "pnl": 60.162248540242516,
       "reason": "converged"
+    },
+    {
+      "y": "MTD",
+      "x": "TMO",
+      "side": "long_spread",
+      "entry_date": "2026-12-02",
+      "entry_y": 1692.97998046875,
+      "entry_x": 702.5,
+      "y_shares": 3,
+      "x_shares": -6,
+      "beta": 0.8978026457770982,
+      "entry_z": -2.681870427527135,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025,
+      "exit_date": "2026-12-11",
+      "exit_y": 1669.489990234375,
+      "exit_x": 671.3400268554688,
+      "borrow": 0.2634375,
+      "pnl": 106.2264306640625,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-10",
-    "SW/PKG": "2026-12-10",
+    "MTD/TMO": "2026-12-11",
+    "SW/PKG": "2026-12-11",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-10",
-    "MTDR/OXY": "2026-12-10",
-    "LKFN/RNST": "2026-12-10",
-    "BANC/FIBK": "2026-12-10",
-    "RF/FIBK": "2026-12-10",
-    "KRG/PECO": "2026-12-10",
-    "TALO/COP": "2026-12-10",
-    "ALL/THG": "2026-12-10",
-    "SHO/APLE": "2026-12-10",
-    "IESC/STRL": "2026-12-10",
-    "MTDR/CHRD": "2026-12-10",
-    "KNX/JBHT": "2026-12-10",
-    "REG/IVT": "2026-12-10",
-    "ENTG/ICHR": "2026-12-10",
-    "SPG/IVT": "2026-12-10",
-    "D/AEE": "2026-12-10",
-    "MSCI/SPGI": "2026-12-10",
-    "KKR/BX": "2026-12-10",
-    "PDFS/COHU": "2026-12-10",
-    "FELE/LECO": "2026-12-10",
-    "RES/LBRT": "2026-12-10",
-    "VMRK/CPT": "2026-12-10",
-    "RHP/APLE": "2026-12-10",
-    "FLS/PH": "2026-12-10",
-    "PENN/CZR": "2026-12-10",
-    "IESC/EME": "2026-12-10",
-    "FDS/MORN": "2026-12-10",
-    "TRNO/EGP": "2026-12-10",
-    "RES/HAL": "2026-12-10",
-    "CWT/MSEX": "2026-12-10",
-    "TRNO/FR": "2026-12-10",
-    "PWR/STRL": "2026-12-10",
-    "YETI/BC": "2026-12-10",
-    "RL/TPR": "2026-12-10",
-    "ITW/LECO": "2026-12-10",
-    "AMP/CRBG": "2026-12-10",
-    "SSD/WMS": "2026-12-10"
+    "PPL/DUK": "2026-12-11",
+    "MTDR/OXY": "2026-12-11",
+    "LKFN/RNST": "2026-12-11",
+    "BANC/FIBK": "2026-12-11",
+    "RF/FIBK": "2026-12-11",
+    "KRG/PECO": "2026-12-11",
+    "TALO/COP": "2026-12-11",
+    "ALL/THG": "2026-12-11",
+    "SHO/APLE": "2026-12-11",
+    "IESC/STRL": "2026-12-11",
+    "MTDR/CHRD": "2026-12-11",
+    "KNX/JBHT": "2026-12-11",
+    "REG/IVT": "2026-12-11",
+    "ENTG/ICHR": "2026-12-11",
+    "SPG/IVT": "2026-12-11",
+    "D/AEE": "2026-12-11",
+    "MSCI/SPGI": "2026-12-11",
+    "KKR/BX": "2026-12-11",
+    "PDFS/COHU": "2026-12-11",
+    "FELE/LECO": "2026-12-11",
+    "RES/LBRT": "2026-12-11",
+    "VMRK/CPT": "2026-12-11",
+    "RHP/APLE": "2026-12-11",
+    "FLS/PH": "2026-12-11",
+    "PENN/CZR": "2026-12-11",
+    "IESC/EME": "2026-12-11",
+    "FDS/MORN": "2026-12-11",
+    "TRNO/EGP": "2026-12-11",
+    "RES/HAL": "2026-12-11",
+    "CWT/MSEX": "2026-12-11",
+    "TRNO/FR": "2026-12-11",
+    "PWR/STRL": "2026-12-11",
+    "YETI/BC": "2026-12-11",
+    "RL/TPR": "2026-12-11",
+    "ITW/LECO": "2026-12-11",
+    "AMP/CRBG": "2026-12-11",
+    "SSD/WMS": "2026-12-11"
   },
   "orders": [
     {
@@ -3117,6 +3187,111 @@
           "ref_price": 115.2699966430664
         }
       ]
+    },
+    {
+      "pair": "PPL/DUK",
+      "event": "open long_spread",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": -2.8348424539781223,
+      "legs": [
+        {
+          "ticker": "PPL",
+          "side": "BUY",
+          "qty": 197,
+          "ref_price": 32.779998779296875
+        },
+        {
+          "ticker": "DUK",
+          "side": "SELL SHORT",
+          "qty": 27,
+          "ref_price": 126.8499984741211
+        }
+      ]
+    },
+    {
+      "pair": "MTDR/OXY",
+      "event": "open long_spread",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": -2.6425539621673773,
+      "legs": [
+        {
+          "ticker": "MTDR",
+          "side": "BUY",
+          "qty": 120,
+          "ref_price": 42.61000061035156
+        },
+        {
+          "ticker": "OXY",
+          "side": "SELL SHORT",
+          "qty": 97,
+          "ref_price": 50.11000061035156
+        }
+      ]
+    },
+    {
+      "pair": "TALO/COP",
+      "event": "open long_spread",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": -2.438618974262913,
+      "legs": [
+        {
+          "ticker": "TALO",
+          "side": "BUY",
+          "qty": 435,
+          "ref_price": 13.359999656677246
+        },
+        {
+          "ticker": "COP",
+          "side": "SELL SHORT",
+          "qty": 32,
+          "ref_price": 128.3699951171875
+        }
+      ]
+    },
+    {
+      "pair": "MTD/TMO",
+      "event": "close",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": -0.26194024352340706,
+      "legs": [
+        {
+          "ticker": "MTD",
+          "side": "SELL",
+          "qty": 3,
+          "ref_price": 1669.489990234375
+        },
+        {
+          "ticker": "TMO",
+          "side": "BUY TO COVER",
+          "qty": 6,
+          "ref_price": 671.3400268554688
+        }
+      ]
+    },
+    {
+      "pair": "AMP/CRBG",
+      "event": "open long_spread",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": -2.4926909608318084,
+      "legs": [
+        {
+          "ticker": "AMP",
+          "side": "BUY",
+          "qty": 18,
+          "ref_price": 466.8399963378906
+        },
+        {
+          "ticker": "CRBG",
+          "side": "SELL SHORT",
+          "qty": 45,
+          "ref_price": 30.15999984741211
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -3771,6 +3946,41 @@
       "action": "open long_spread",
       "z": -2.2877414020774016,
       "reason": "z -2.29 \u2264 -2.0: SSD fell behind WMS, so buy SSD / short WMS (hedge ratio 0.22)"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "PPL/DUK",
+      "action": "open long_spread",
+      "z": -2.8348424539781223,
+      "reason": "z -2.83 \u2264 -2.0: PPL fell behind DUK, so buy PPL / short DUK (hedge ratio 0.55)"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "MTDR/OXY",
+      "action": "open long_spread",
+      "z": -2.6425539621673773,
+      "reason": "z -2.64 \u2264 -2.0: MTDR fell behind OXY, so buy MTDR / short OXY (hedge ratio 0.95)"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "TALO/COP",
+      "action": "open long_spread",
+      "z": -2.438618974262913,
+      "reason": "z -2.44 \u2264 -2.0: TALO fell behind COP, so buy TALO / short COP (hedge ratio 0.72)"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "MTD/TMO",
+      "action": "close",
+      "z": -0.26194024352340706,
+      "reason": "z -0.26 back within \u00b10.5: the spread converged, take the profit"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "AMP/CRBG",
+      "action": "open long_spread",
+      "z": -2.4926909608318084,
+      "reason": "z -2.49 \u2264 -2.0: AMP fell behind CRBG, so buy AMP / short CRBG (hedge ratio 0.16)"
     }
   ],
   "equity": [
@@ -4093,6 +4303,16 @@
       "gross": 115203.41996622086,
       "margin": 57601.70998311043,
       "free": 51618.91293576064
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 110335.21309969792,
+      "unrealised": -891.0687571628921,
+      "equity": 109444.14434253503,
+      "open": 15,
+      "gross": 144406.95910978317,
+      "margin": 72203.47955489159,
+      "free": 37240.66478764344
     }
   ]
 }

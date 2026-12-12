@@ -1,10 +1,10 @@
 {
-  "cash": 19755.912447675528,
+  "cash": 20555.9066114568,
   "starting_cash": 25000.0,
   "holdings": {
     "COF": 7,
     "KDP": 26,
-    "XLF": -53,
+    "XLF": -86,
     "XLP": -17,
     "XLY": -11,
     "DGX": -4,
@@ -12,49 +12,46 @@
     "HBAN": 138,
     "ELV": 4,
     "XLV": 3,
-    "BE": -6,
     "EBAY": 16,
-    "XLI": 8,
     "SNDK": -4,
     "XLK": 12,
-    "NTRS": 8
+    "NTRS": 8,
+    "MET": 14
   },
-  "last_rebalance": "2026-12-10",
+  "last_rebalance": "2026-12-11",
   "last_prices": {
-    "COF": 170.0,
-    "KDP": 33.09000015258789,
-    "XLF": 54.66999816894531,
-    "XLP": 89.91000366210938,
-    "XLY": 114.36000061035156,
-    "DGX": 265.94000244140625,
-    "WSM": 183.16000366210938,
-    "HBAN": 13.539999961853027,
-    "ELV": 377.6300048828125,
-    "XLV": 179.63999938964844,
-    "BE": 180.30999755859375,
-    "EBAY": 101.41999816894531,
-    "XLI": 162.4600067138672,
-    "SNDK": 85.43000030517578,
-    "XLK": 154.1999969482422,
-    "NTRS": 155.89999389648438
+    "COF": 169.6699981689453,
+    "KDP": 32.939998626708984,
+    "XLF": 54.310001373291016,
+    "XLP": 89.27999877929688,
+    "XLY": 115.2699966430664,
+    "DGX": 264.44000244140625,
+    "WSM": 182.38999938964844,
+    "HBAN": 12.640000343322754,
+    "ELV": 369.67999267578125,
+    "XLV": 179.4600067138672,
+    "EBAY": 105.62000274658203,
+    "SNDK": 85.58999633789062,
+    "XLK": 156.07000732421875,
+    "NTRS": 154.3800048828125,
+    "MET": 88.72000122070312
   },
   "price_dates": {
-    "COF": "2026-12-10",
-    "KDP": "2026-12-10",
-    "XLF": "2026-12-10",
-    "XLP": "2026-12-10",
-    "XLY": "2026-12-10",
-    "DGX": "2026-12-10",
-    "WSM": "2026-12-10",
-    "HBAN": "2026-12-10",
-    "ELV": "2026-12-10",
-    "XLV": "2026-12-10",
-    "BE": "2026-12-10",
-    "EBAY": "2026-12-10",
-    "XLI": "2026-12-10",
-    "SNDK": "2026-12-10",
-    "XLK": "2026-12-10",
-    "NTRS": "2026-12-10"
+    "COF": "2026-12-11",
+    "KDP": "2026-12-11",
+    "XLF": "2026-12-11",
+    "XLP": "2026-12-11",
+    "XLY": "2026-12-11",
+    "DGX": "2026-12-11",
+    "WSM": "2026-12-11",
+    "HBAN": "2026-12-11",
+    "ELV": "2026-12-11",
+    "XLV": "2026-12-11",
+    "EBAY": "2026-12-11",
+    "SNDK": "2026-12-11",
+    "XLK": "2026-12-11",
+    "NTRS": "2026-12-11",
+    "MET": "2026-12-11"
   },
   "orders": [
     {
@@ -1148,6 +1145,66 @@
           "ref_price": 180.30999755859375
         }
       ]
+    },
+    {
+      "pair": "SECTOR ARB BE",
+      "event": "rebalance",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "BE",
+          "side": "BUY TO COVER",
+          "qty": 6,
+          "ref_price": 175.94000244140625
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB MET",
+      "event": "rebalance",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "MET",
+          "side": "BUY",
+          "qty": 14,
+          "ref_price": 88.72000122070312
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLF",
+      "event": "rebalance",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLF",
+          "side": "SELL SHORT",
+          "qty": 33,
+          "ref_price": 54.310001373291016
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLI",
+      "event": "rebalance",
+      "signal_date": "2026-12-11",
+      "execute_on": "2026-12-14",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLI",
+          "side": "SELL",
+          "qty": 8,
+          "ref_price": 163.52999877929688
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -1676,6 +1733,34 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "z +0.58 vs XLI: not back yet, holding"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "SECTOR ARB BE",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z +0.35 vs XLI: back within \u00b10.5, converged"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "SECTOR ARB MET",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -3.75 vs XLF: MET fell behind its sector, so short XLF / buy MET"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "SECTOR ARB XLF",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLF sector trades"
+    },
+    {
+      "date": "2026-12-11",
+      "pair": "SECTOR ARB XLI",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
     }
   ],
   "equity": [
@@ -1878,6 +1963,16 @@
       "gross": 21808.019956588745,
       "margin": 10904.009978294373,
       "free": 14317.362489446463
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 20555.9066114568,
+      "unrealised": 4630.430116653442,
+      "equity": 25186.336728110244,
+      "open": 15,
+      "gross": 22343.450227737427,
+      "margin": 11171.725113868713,
+      "free": 14014.61161424153
     }
   ]
 }
