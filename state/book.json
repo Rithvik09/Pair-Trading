@@ -1,5 +1,5 @@
 {
-  "cash": 110346.69142952682,
+  "cash": 110645.09631870606,
   "starting_cash": 100000.0,
   "blocked": [],
   "positions": {
@@ -18,22 +18,6 @@
       "costs": 5.0,
       "borrow_fee_y": 0.0,
       "borrow_fee_x": 0.0025
-    },
-    "IESC/STRL": {
-      "y": "IESC",
-      "x": "STRL",
-      "side": "short_spread",
-      "entry_date": "2026-11-24",
-      "entry_y": 166.0399932861328,
-      "entry_x": 256.1499938964844,
-      "y_shares": -36,
-      "x_shares": 15,
-      "beta": 0.6728795669832289,
-      "entry_z": 2.267381184766637,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0025,
-      "borrow_fee_x": 0.0
     },
     "RF/FIBK": {
       "y": "RF",
@@ -201,7 +185,7 @@
       "side": "long_spread",
       "entry_date": "2026-12-11",
       "entry_y": 466.8399963378906,
-      "entry_x": 30.15999984741211,
+      "entry_x": 29.915193557739258,
       "y_shares": 18,
       "x_shares": -45,
       "beta": 0.15996555531528958,
@@ -1244,50 +1228,72 @@
       "borrow": 1.400675870259603,
       "pnl": 35.063435457865396,
       "reason": "converged"
+    },
+    {
+      "y": "IESC",
+      "x": "STRL",
+      "side": "short_spread",
+      "entry_date": "2026-11-24",
+      "entry_y": 166.0399932861328,
+      "entry_x": 256.1499938964844,
+      "y_shares": -36,
+      "x_shares": 15,
+      "beta": 0.6728795669832289,
+      "entry_z": 2.267381184766637,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0025,
+      "borrow_fee_x": 0.0,
+      "exit_date": "2026-12-17",
+      "exit_y": 183.3300018310547,
+      "exit_x": 318.2699890136719,
+      "borrow": 0.9547299613952637,
+      "pnl": 298.4048891792297,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-16",
-    "SW/PKG": "2026-12-16",
+    "MTD/TMO": "2026-12-17",
+    "SW/PKG": "2026-12-17",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-16",
-    "MTDR/OXY": "2026-12-16",
-    "LKFN/RNST": "2026-12-16",
-    "BANC/FIBK": "2026-12-16",
-    "RF/FIBK": "2026-12-16",
-    "KRG/PECO": "2026-12-16",
-    "TALO/COP": "2026-12-16",
-    "ALL/THG": "2026-12-16",
-    "SHO/APLE": "2026-12-16",
-    "IESC/STRL": "2026-12-16",
-    "MTDR/CHRD": "2026-12-16",
-    "KNX/JBHT": "2026-12-16",
-    "REG/IVT": "2026-12-16",
-    "ENTG/ICHR": "2026-12-16",
-    "SPG/IVT": "2026-12-16",
-    "D/AEE": "2026-12-16",
-    "MSCI/SPGI": "2026-12-16",
-    "KKR/BX": "2026-12-16",
-    "PDFS/COHU": "2026-12-16",
-    "FELE/LECO": "2026-12-16",
-    "RES/LBRT": "2026-12-16",
-    "VMRK/CPT": "2026-12-16",
-    "RHP/APLE": "2026-12-16",
-    "FLS/PH": "2026-12-16",
-    "PENN/CZR": "2026-12-16",
-    "IESC/EME": "2026-12-16",
-    "FDS/MORN": "2026-12-16",
-    "TRNO/EGP": "2026-12-16",
-    "RES/HAL": "2026-12-16",
-    "CWT/MSEX": "2026-12-16",
-    "TRNO/FR": "2026-12-16",
-    "PWR/STRL": "2026-12-16",
-    "YETI/BC": "2026-12-16",
-    "RL/TPR": "2026-12-16",
-    "ITW/LECO": "2026-12-16",
-    "AMP/CRBG": "2026-12-16",
-    "SSD/WMS": "2026-12-16"
+    "PPL/DUK": "2026-12-17",
+    "MTDR/OXY": "2026-12-17",
+    "LKFN/RNST": "2026-12-17",
+    "BANC/FIBK": "2026-12-17",
+    "RF/FIBK": "2026-12-17",
+    "KRG/PECO": "2026-12-17",
+    "TALO/COP": "2026-12-17",
+    "ALL/THG": "2026-12-17",
+    "SHO/APLE": "2026-12-17",
+    "IESC/STRL": "2026-12-17",
+    "MTDR/CHRD": "2026-12-17",
+    "KNX/JBHT": "2026-12-17",
+    "REG/IVT": "2026-12-17",
+    "ENTG/ICHR": "2026-12-17",
+    "SPG/IVT": "2026-12-17",
+    "D/AEE": "2026-12-17",
+    "MSCI/SPGI": "2026-12-17",
+    "KKR/BX": "2026-12-17",
+    "PDFS/COHU": "2026-12-17",
+    "FELE/LECO": "2026-12-17",
+    "RES/LBRT": "2026-12-17",
+    "VMRK/CPT": "2026-12-17",
+    "RHP/APLE": "2026-12-17",
+    "FLS/PH": "2026-12-17",
+    "PENN/CZR": "2026-12-17",
+    "IESC/EME": "2026-12-17",
+    "FDS/MORN": "2026-12-17",
+    "TRNO/EGP": "2026-12-17",
+    "RES/HAL": "2026-12-17",
+    "CWT/MSEX": "2026-12-17",
+    "TRNO/FR": "2026-12-17",
+    "PWR/STRL": "2026-12-17",
+    "YETI/BC": "2026-12-17",
+    "RL/TPR": "2026-12-17",
+    "ITW/LECO": "2026-12-17",
+    "AMP/CRBG": "2026-12-17",
+    "SSD/WMS": "2026-12-17"
   },
   "orders": [
     {
@@ -3494,11 +3500,30 @@
           "ref_price": 662.6699829101562
         }
       ]
+    },
+    {
+      "pair": "IESC/STRL",
+      "event": "close",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.28141226174766126,
+      "legs": [
+        {
+          "ticker": "IESC",
+          "side": "BUY TO COVER",
+          "qty": 36,
+          "ref_price": 183.3300018310547
+        },
+        {
+          "ticker": "STRL",
+          "side": "SELL",
+          "qty": 15,
+          "ref_price": 318.2699890136719
+        }
+      ]
     }
   ],
-  "last_run_warnings": [
-    "\u26a0 Yahoo hasn't published the 2026-12-17 close yet (latest: 2026-12-16). Orders are based on the latest close available; the next run catches up."
-  ],
+  "last_run_warnings": [],
   "log": [
     {
       "date": "2026-10-27",
@@ -4227,6 +4252,13 @@
       "action": "open long_spread",
       "z": -2.0860114523934348,
       "reason": "z -2.09 \u2264 -2.0: MTD fell behind TMO, so buy MTD / short TMO (hedge ratio 0.94)"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "IESC/STRL",
+      "action": "close",
+      "z": 0.28141226174766126,
+      "reason": "z +0.28 back within \u00b10.5: the spread converged, take the profit"
     }
   ],
   "equity": [
@@ -4589,6 +4621,16 @@
       "gross": 161067.83999347687,
       "margin": 80533.91999673843,
       "free": 28117.14694211792
+    },
+    {
+      "date": "2026-12-17",
+      "cash": 110645.09631870606,
+      "unrealised": -1418.494170285778,
+      "equity": 109226.60214842028,
+      "open": 16,
+      "gross": 152676.879011631,
+      "margin": 76338.4395058155,
+      "free": 32888.16264260477
     }
   ]
 }

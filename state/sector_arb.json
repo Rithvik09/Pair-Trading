@@ -1,10 +1,8 @@
 {
-  "cash": 22833.3369673494,
+  "cash": 21046.292866225696,
   "starting_cash": 25000.0,
   "holdings": {
-    "KDP": 26,
-    "XLF": -86,
-    "XLP": -17,
+    "XLF": -47,
     "XLY": -11,
     "DGX": -4,
     "WSM": 9,
@@ -12,49 +10,45 @@
     "ELV": 4,
     "XLV": 3,
     "EBAY": 16,
-    "SNDK": -4,
-    "XLK": 12,
     "NTRS": 8,
     "MET": 14,
     "EXR": 7,
-    "XLRE": -32
+    "XLRE": -32,
+    "BAC": -22,
+    "XLI": 10
   },
-  "last_rebalance": "2026-12-16",
+  "last_rebalance": "2026-12-17",
   "last_prices": {
-    "KDP": 32.33000183105469,
-    "XLF": 53.16999816894531,
-    "XLP": 87.72000122070312,
-    "XLY": 113.33000183105469,
-    "DGX": 268.55999755859375,
-    "WSM": 182.3000030517578,
-    "HBAN": 12.84000015258789,
-    "ELV": 357.5899963378906,
-    "XLV": 176.33999633789062,
-    "EBAY": 101.19999694824219,
-    "SNDK": 92.01000213623047,
-    "XLK": 156.5399932861328,
-    "NTRS": 150.88999938964844,
-    "MET": 85.98999786376953,
-    "EXR": 155.11000061035156,
-    "XLRE": 43.7599983215332
+    "XLF": 54.25,
+    "XLY": 115.36000061035156,
+    "DGX": 271.3299865722656,
+    "WSM": 180.3000030517578,
+    "HBAN": 13.069999694824219,
+    "ELV": 366.95001220703125,
+    "XLV": 177.8000030517578,
+    "EBAY": 99.62999725341797,
+    "NTRS": 154.2100067138672,
+    "MET": 88.86000061035156,
+    "EXR": 155.22999572753906,
+    "XLRE": 44.209999084472656,
+    "BAC": 46.11000061035156,
+    "XLI": 163.63999938964844
   },
   "price_dates": {
-    "KDP": "2026-12-16",
-    "XLF": "2026-12-16",
-    "XLP": "2026-12-16",
-    "XLY": "2026-12-16",
-    "DGX": "2026-12-16",
-    "WSM": "2026-12-16",
-    "HBAN": "2026-12-16",
-    "ELV": "2026-12-16",
-    "XLV": "2026-12-16",
-    "EBAY": "2026-12-16",
-    "SNDK": "2026-12-16",
-    "XLK": "2026-12-16",
-    "NTRS": "2026-12-16",
-    "MET": "2026-12-16",
-    "EXR": "2026-12-16",
-    "XLRE": "2026-12-16"
+    "XLF": "2026-12-17",
+    "XLY": "2026-12-17",
+    "DGX": "2026-12-17",
+    "WSM": "2026-12-17",
+    "HBAN": "2026-12-17",
+    "ELV": "2026-12-17",
+    "XLV": "2026-12-17",
+    "EBAY": "2026-12-17",
+    "NTRS": "2026-12-17",
+    "MET": "2026-12-17",
+    "EXR": "2026-12-17",
+    "XLRE": "2026-12-17",
+    "BAC": "2026-12-17",
+    "XLI": "2026-12-17"
   },
   "orders": [
     {
@@ -1283,11 +1277,114 @@
           "ref_price": 12.84000015258789
         }
       ]
+    },
+    {
+      "pair": "SECTOR ARB BAC",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "BAC",
+          "side": "SELL SHORT",
+          "qty": 22,
+          "ref_price": 46.11000061035156
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB KDP",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "KDP",
+          "side": "SELL",
+          "qty": 26,
+          "ref_price": 32.779998779296875
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB SNDK",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "SNDK",
+          "side": "BUY TO COVER",
+          "qty": 4,
+          "ref_price": 96.55000305175781
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLF",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLF",
+          "side": "BUY TO COVER",
+          "qty": 39,
+          "ref_price": 54.25
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLI",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLI",
+          "side": "BUY",
+          "qty": 10,
+          "ref_price": 163.63999938964844
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLK",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLK",
+          "side": "SELL",
+          "qty": 12,
+          "ref_price": 165.47999572753906
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLP",
+      "event": "rebalance",
+      "signal_date": "2026-12-17",
+      "execute_on": "2026-12-18",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLP",
+          "side": "BUY TO COVER",
+          "qty": 17,
+          "ref_price": 88.0199966430664
+        }
+      ]
     }
   ],
-  "last_run_warnings": [
-    "\u26a0 Yahoo hasn't published the 2026-12-17 close yet (latest: 2026-12-16). Orders are based on the latest close available; the next run catches up."
-  ],
+  "last_run_warnings": [],
   "log": [
     {
       "date": "2026-11-12",
@@ -1876,6 +1973,62 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "z -0.89 vs XLF: not back yet, holding"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB BAC",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z +2.88 vs XLF: BAC ran ahead of its sector, so short BAC / buy XLF"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB GEV",
+      "action": "too small GEV",
+      "z": 0.0,
+      "reason": "z +2.83 vs XLI: GEV ran ahead of its sector, so short GEV / buy XLI, but -$741 doesn't buy one share at $805.20"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB KDP",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -0.25 vs XLP: back within \u00b10.5, converged"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB SNDK",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z +0.11 vs XLK: back within \u00b10.5, converged"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB XLF",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLF sector trades"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB XLI",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLI sector trades"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB XLK",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-17",
+      "pair": "SECTOR ARB XLP",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
     }
   ],
   "equity": [
@@ -2118,6 +2271,16 @@
       "gross": 22679.57973098755,
       "margin": 11339.789865493774,
       "free": 13866.947175860754
+    },
+    {
+      "date": "2026-12-17",
+      "cash": 21046.292866225696,
+      "unrealised": 4196.490104675293,
+      "equity": 25242.78297090099,
+      "open": 14,
+      "gross": 18862.82997894287,
+      "margin": 9431.414989471436,
+      "free": 15811.367981429554
     }
   ]
 }
