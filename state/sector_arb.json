@@ -1,12 +1,11 @@
 {
-  "cash": 23684.277257863607,
+  "cash": 22983.42453730735,
   "starting_cash": 25000.0,
   "holdings": {
-    "XLF": -47,
-    "XLY": -11,
+    "XLF": -19,
+    "XLY": -20,
     "DGX": -4,
     "WSM": 9,
-    "HBAN": 85,
     "ELV": 4,
     "XLV": 3,
     "EBAY": 16,
@@ -16,7 +15,8 @@
     "XLRE": -32,
     "BAC": -22,
     "TWLO": 5,
-    "XLK": -9
+    "XLK": -9,
+    "LEN": 21
   },
   "last_rebalance": "2026-12-18",
   "last_prices": {
@@ -24,7 +24,6 @@
     "XLY": 117.66999816894531,
     "DGX": 271.80999755859375,
     "WSM": 182.16000366210938,
-    "HBAN": 13.229999542236328,
     "ELV": 370.7900085449219,
     "XLV": 178.0399932861328,
     "EBAY": 101.08000183105469,
@@ -34,14 +33,14 @@
     "XLRE": 44.29999923706055,
     "BAC": 46.560001373291016,
     "TWLO": 168.91000366210938,
-    "XLK": 168.27000427246094
+    "XLK": 168.27000427246094,
+    "LEN": 64.0199966430664
   },
   "price_dates": {
     "XLF": "2026-12-18",
     "XLY": "2026-12-18",
     "DGX": "2026-12-18",
     "WSM": "2026-12-18",
-    "HBAN": "2026-12-18",
     "ELV": "2026-12-18",
     "XLV": "2026-12-18",
     "EBAY": "2026-12-18",
@@ -51,7 +50,8 @@
     "XLRE": "2026-12-18",
     "BAC": "2026-12-18",
     "TWLO": "2026-12-18",
-    "XLK": "2026-12-18"
+    "XLK": "2026-12-18",
+    "LEN": "2026-12-18"
   },
   "orders": [
     {
@@ -1445,6 +1445,66 @@
           "ref_price": 168.27000427246094
         }
       ]
+    },
+    {
+      "pair": "SECTOR ARB HBAN",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "HBAN",
+          "side": "SELL",
+          "qty": 85,
+          "ref_price": 13.229999542236328
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB LEN",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "LEN",
+          "side": "BUY",
+          "qty": 21,
+          "ref_price": 64.0199966430664
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLF",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLF",
+          "side": "BUY TO COVER",
+          "qty": 28,
+          "ref_price": 54.90999984741211
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLY",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLY",
+          "side": "SELL SHORT",
+          "qty": 9,
+          "ref_price": 117.66999816894531
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -2120,6 +2180,34 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "hedge for the XLK sector trades"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB HBAN",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -0.47 vs XLF: back within \u00b10.5, converged"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB LEN",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -3.07 vs XLY: LEN fell behind its sector, so short XLY / buy LEN"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB XLF",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLF sector trades"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB XLY",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLY sector trades"
     }
   ],
   "equity": [
@@ -2375,13 +2463,13 @@
     },
     {
       "date": "2026-12-18",
-      "cash": 23684.277257863607,
-      "unrealised": 1597.640007019043,
-      "equity": 25281.91726488265,
+      "cash": 22983.42453730735,
+      "unrealised": 2295.959987640381,
+      "equity": 25279.38452494773,
       "open": 15,
-      "gross": 19435.100021362305,
-      "margin": 9717.550010681152,
-      "free": 15564.367254201497
+      "gross": 19176.51997756958,
+      "margin": 9588.25998878479,
+      "free": 15691.12453616294
     }
   ]
 }
