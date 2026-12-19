@@ -1,5 +1,5 @@
 {
-  "cash": 21046.292866225696,
+  "cash": 23684.277257863607,
   "starting_cash": 25000.0,
   "holdings": {
     "XLF": -47,
@@ -10,45 +10,48 @@
     "ELV": 4,
     "XLV": 3,
     "EBAY": 16,
-    "NTRS": 8,
+    "NTRS": 6,
     "MET": 14,
     "EXR": 7,
     "XLRE": -32,
     "BAC": -22,
-    "XLI": 10
+    "TWLO": 5,
+    "XLK": -9
   },
-  "last_rebalance": "2026-12-17",
+  "last_rebalance": "2026-12-18",
   "last_prices": {
-    "XLF": 54.25,
-    "XLY": 115.36000061035156,
-    "DGX": 271.3299865722656,
-    "WSM": 180.3000030517578,
-    "HBAN": 13.069999694824219,
-    "ELV": 366.95001220703125,
-    "XLV": 177.8000030517578,
-    "EBAY": 99.62999725341797,
-    "NTRS": 154.2100067138672,
-    "MET": 88.86000061035156,
-    "EXR": 155.22999572753906,
-    "XLRE": 44.209999084472656,
-    "BAC": 46.11000061035156,
-    "XLI": 163.63999938964844
+    "XLF": 54.90999984741211,
+    "XLY": 117.66999816894531,
+    "DGX": 271.80999755859375,
+    "WSM": 182.16000366210938,
+    "HBAN": 13.229999542236328,
+    "ELV": 370.7900085449219,
+    "XLV": 178.0399932861328,
+    "EBAY": 101.08000183105469,
+    "NTRS": 155.25999450683594,
+    "MET": 89.31999969482422,
+    "EXR": 155.88999938964844,
+    "XLRE": 44.29999923706055,
+    "BAC": 46.560001373291016,
+    "TWLO": 168.91000366210938,
+    "XLK": 168.27000427246094
   },
   "price_dates": {
-    "XLF": "2026-12-17",
-    "XLY": "2026-12-17",
-    "DGX": "2026-12-17",
-    "WSM": "2026-12-17",
-    "HBAN": "2026-12-17",
-    "ELV": "2026-12-17",
-    "XLV": "2026-12-17",
-    "EBAY": "2026-12-17",
-    "NTRS": "2026-12-17",
-    "MET": "2026-12-17",
-    "EXR": "2026-12-17",
-    "XLRE": "2026-12-17",
-    "BAC": "2026-12-17",
-    "XLI": "2026-12-17"
+    "XLF": "2026-12-18",
+    "XLY": "2026-12-18",
+    "DGX": "2026-12-18",
+    "WSM": "2026-12-18",
+    "HBAN": "2026-12-18",
+    "ELV": "2026-12-18",
+    "XLV": "2026-12-18",
+    "EBAY": "2026-12-18",
+    "NTRS": "2026-12-18",
+    "MET": "2026-12-18",
+    "EXR": "2026-12-18",
+    "XLRE": "2026-12-18",
+    "BAC": "2026-12-18",
+    "TWLO": "2026-12-18",
+    "XLK": "2026-12-18"
   },
   "orders": [
     {
@@ -1382,6 +1385,66 @@
           "ref_price": 88.0199966430664
         }
       ]
+    },
+    {
+      "pair": "SECTOR ARB NTRS",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "NTRS",
+          "side": "SELL",
+          "qty": 2,
+          "ref_price": 155.25999450683594
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB TWLO",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "TWLO",
+          "side": "BUY",
+          "qty": 5,
+          "ref_price": 168.91000366210938
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLI",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLI",
+          "side": "SELL",
+          "qty": 10,
+          "ref_price": 165.97999572753906
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLK",
+      "event": "rebalance",
+      "signal_date": "2026-12-18",
+      "execute_on": "2026-12-21",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLK",
+          "side": "SELL SHORT",
+          "qty": 9,
+          "ref_price": 168.27000427246094
+        }
+      ]
     }
   ],
   "last_run_warnings": [],
@@ -2029,6 +2092,34 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB NTRS",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -1.19 vs XLF: not back yet, holding"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB TWLO",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z -3.24 vs XLK: TWLO fell behind its sector, so short XLK / buy TWLO"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB XLI",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-18",
+      "pair": "SECTOR ARB XLK",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLK sector trades"
     }
   ],
   "equity": [
@@ -2281,6 +2372,16 @@
       "gross": 18862.82997894287,
       "margin": 9431.414989471436,
       "free": 15811.367981429554
+    },
+    {
+      "date": "2026-12-18",
+      "cash": 23684.277257863607,
+      "unrealised": 1597.640007019043,
+      "equity": 25281.91726488265,
+      "open": 15,
+      "gross": 19435.100021362305,
+      "margin": 9717.550010681152,
+      "free": 15564.367254201497
     }
   ]
 }
