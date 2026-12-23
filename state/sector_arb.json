@@ -1,5 +1,5 @@
 {
-  "cash": 24947.908519097975,
+  "cash": 24947.837614931992,
   "starting_cash": 25000.0,
   "holdings": {
     "XLF": -19,
@@ -19,7 +19,7 @@
     "VST": -12,
     "XLU": 14
   },
-  "last_rebalance": "2026-12-21",
+  "last_rebalance": "2026-12-22",
   "last_prices": {
     "XLF": 54.95000076293945,
     "XLY": 117.54000091552734,
@@ -39,22 +39,22 @@
     "XLU": 42.84000015258789
   },
   "price_dates": {
-    "XLF": "2026-12-21",
-    "XLY": "2026-12-21",
-    "DGX": "2026-12-21",
-    "WSM": "2026-12-21",
-    "XLV": "2026-12-21",
-    "EBAY": "2026-12-21",
-    "NTRS": "2026-12-21",
-    "MET": "2026-12-21",
-    "EXR": "2026-12-21",
-    "XLRE": "2026-12-21",
-    "BAC": "2026-12-21",
-    "TWLO": "2026-12-21",
-    "XLK": "2026-12-21",
-    "LEN": "2026-12-21",
-    "VST": "2026-12-21",
-    "XLU": "2026-12-21"
+    "XLF": "2026-12-22",
+    "XLY": "2026-12-22",
+    "DGX": "2026-12-22",
+    "WSM": "2026-12-22",
+    "XLV": "2026-12-22",
+    "EBAY": "2026-12-22",
+    "NTRS": "2026-12-22",
+    "MET": "2026-12-22",
+    "EXR": "2026-12-22",
+    "XLRE": "2026-12-22",
+    "BAC": "2026-12-22",
+    "TWLO": "2026-12-22",
+    "XLK": "2026-12-22",
+    "LEN": "2026-12-22",
+    "VST": "2026-12-22",
+    "XLU": "2026-12-22"
   },
   "orders": [
     {
@@ -1571,7 +1571,22 @@
     }
   ],
   "last_run_warnings": [
-    "\u26a0 Yahoo hasn't published the 2026-12-22 close yet (latest: 2026-12-21). Orders are based on the latest close available; the next run catches up."
+    "\u26a0 SECTOR ARB: no price for BAC at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for DGX at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for EBAY at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for EXR at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for LEN at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for MET at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for NTRS at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for TWLO at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for VST at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for WSM at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLF at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLK at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLRE at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLU at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLV at the 2026-12-22 close, so its holding was left as it is",
+    "\u26a0 SECTOR ARB: no price for XLY at the 2026-12-22 close, so its holding was left as it is"
   ],
   "log": [
     {
@@ -2573,6 +2588,16 @@
       "gross": 20764.860076904297,
       "margin": 10382.430038452148,
       "free": 14909.938754388502
+    },
+    {
+      "date": "2026-12-22",
+      "cash": 24947.837614931992,
+      "unrealised": 344.4602737426758,
+      "equity": 25292.297888674668,
+      "open": 16,
+      "gross": 20764.860076904297,
+      "margin": 10382.430038452148,
+      "free": 14909.86785022252
     }
   ]
 }
