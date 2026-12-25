@@ -1,12 +1,10 @@
 {
-  "cash": 23552.12702475075,
+  "cash": 22858.99605748676,
   "starting_cash": 25000.0,
   "holdings": {
     "XLF": -19,
-    "XLY": -14,
-    "DGX": -4,
+    "XLY": 1,
     "WSM": 13,
-    "XLV": 7,
     "EBAY": 16,
     "NTRS": 6,
     "MET": 14,
@@ -17,44 +15,43 @@
     "XLK": -9,
     "LEN": 21,
     "VST": -12,
-    "XLU": 14
+    "XLU": 14,
+    "TPR": -7
   },
-  "last_rebalance": "2026-12-23",
+  "last_rebalance": "2026-12-24",
   "last_prices": {
-    "XLF": 55.52000045776367,
-    "XLY": 118.38999938964844,
-    "DGX": 270.489990234375,
-    "WSM": 177.4199981689453,
-    "XLV": 179.75999450683594,
-    "EBAY": 98.30000305175781,
-    "NTRS": 155.74000549316406,
-    "MET": 91.29000091552734,
-    "EXR": 157.72999572753906,
-    "XLRE": 44.63999938964844,
-    "BAC": 46.88999938964844,
-    "TWLO": 174.3000030517578,
-    "XLK": 166.80999755859375,
-    "LEN": 63.31999969482422,
-    "VST": 147.9199981689453,
-    "XLU": 43.349998474121094
+    "XLF": 56.099998474121094,
+    "XLY": 119.01000213623047,
+    "WSM": 177.0800018310547,
+    "EBAY": 98.54000091552734,
+    "NTRS": 156.5399932861328,
+    "MET": 92.18000030517578,
+    "EXR": 159.1300048828125,
+    "XLRE": 45.16999816894531,
+    "BAC": 47.45000076293945,
+    "TWLO": 176.22000122070312,
+    "XLK": 167.55999755859375,
+    "LEN": 63.15999984741211,
+    "VST": 148.74000549316406,
+    "XLU": 43.689998626708984,
+    "TPR": 129.8699951171875
   },
   "price_dates": {
-    "XLF": "2026-12-23",
-    "XLY": "2026-12-23",
-    "DGX": "2026-12-23",
-    "WSM": "2026-12-23",
-    "XLV": "2026-12-23",
-    "EBAY": "2026-12-23",
-    "NTRS": "2026-12-23",
-    "MET": "2026-12-23",
-    "EXR": "2026-12-23",
-    "XLRE": "2026-12-23",
-    "BAC": "2026-12-23",
-    "TWLO": "2026-12-23",
-    "XLK": "2026-12-23",
-    "LEN": "2026-12-23",
-    "VST": "2026-12-23",
-    "XLU": "2026-12-23"
+    "XLF": "2026-12-24",
+    "XLY": "2026-12-24",
+    "WSM": "2026-12-24",
+    "EBAY": "2026-12-24",
+    "NTRS": "2026-12-24",
+    "MET": "2026-12-24",
+    "EXR": "2026-12-24",
+    "XLRE": "2026-12-24",
+    "BAC": "2026-12-24",
+    "TWLO": "2026-12-24",
+    "XLK": "2026-12-24",
+    "LEN": "2026-12-24",
+    "VST": "2026-12-24",
+    "XLU": "2026-12-24",
+    "TPR": "2026-12-24"
   },
   "orders": [
     {
@@ -1598,11 +1595,75 @@
           "ref_price": 118.38999938964844
         }
       ]
+    },
+    {
+      "pair": "SECTOR ARB DGX",
+      "event": "rebalance",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "DGX",
+          "side": "BUY TO COVER",
+          "qty": 4,
+          "ref_price": 271.2099914550781
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB TPR",
+      "event": "rebalance",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "TPR",
+          "side": "SELL SHORT",
+          "qty": 7,
+          "ref_price": 129.8699951171875
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLV",
+      "event": "rebalance",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLV",
+          "side": "SELL",
+          "qty": 7,
+          "ref_price": 181.47999572753906
+        }
+      ]
+    },
+    {
+      "pair": "SECTOR ARB XLY",
+      "event": "rebalance",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": 0.0,
+      "legs": [
+        {
+          "ticker": "XLY",
+          "side": "BUY TO COVER",
+          "qty": 14,
+          "ref_price": 119.01000213623047
+        },
+        {
+          "ticker": "XLY",
+          "side": "BUY",
+          "qty": 1,
+          "ref_price": 119.01000213623047
+        }
+      ]
     }
   ],
-  "last_run_warnings": [
-    "\u26a0 Yahoo hasn't published the 2026-12-24 close yet (latest: 2026-12-23). Orders are based on the latest close available; the next run catches up."
-  ],
+  "last_run_warnings": [],
   "log": [
     {
       "date": "2026-11-12",
@@ -2345,6 +2406,34 @@
       "action": "rebalance",
       "z": 0.0,
       "reason": "hedge for the XLY sector trades"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "SECTOR ARB DGX",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z +0.31 vs XLV: back within \u00b10.5, converged"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "SECTOR ARB TPR",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "z +2.48 vs XLY: TPR ran ahead of its sector, so short TPR / buy XLY"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "SECTOR ARB XLV",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "no longer a target: closed"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "SECTOR ARB XLY",
+      "action": "rebalance",
+      "z": 0.0,
+      "reason": "hedge for the XLY sector trades"
     }
   ],
   "equity": [
@@ -2637,6 +2726,16 @@
       "gross": 20792.99987411499,
       "margin": 10396.499937057495,
       "free": 14887.247193436662
+    },
+    {
+      "date": "2026-12-24",
+      "cash": 22858.99605748676,
+      "unrealised": 2403.230083465576,
+      "equity": 25262.226140952334,
+      "open": 15,
+      "gross": 17917.729961395264,
+      "margin": 8958.864980697632,
+      "free": 16303.361160254703
     }
   ]
 }

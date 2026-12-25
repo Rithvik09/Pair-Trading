@@ -1,5 +1,5 @@
 {
-  "cash": 111376.94315579272,
+  "cash": 111680.880601185,
   "starting_cash": 100000.0,
   "blocked": [],
   "positions": {
@@ -126,38 +126,6 @@
       "x_shares": -32,
       "beta": 0.7174687277579156,
       "entry_z": -2.438618974262913,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0,
-      "borrow_fee_x": 0.0025
-    },
-    "AMP/CRBG": {
-      "y": "AMP",
-      "x": "CRBG",
-      "side": "long_spread",
-      "entry_date": "2026-12-11",
-      "entry_y": 466.8399963378906,
-      "entry_x": 29.915193557739258,
-      "y_shares": 18,
-      "x_shares": -45,
-      "beta": 0.15996555531528958,
-      "entry_z": -2.4926909608318084,
-      "notional": 10000.0,
-      "costs": 5.0,
-      "borrow_fee_y": 0.0,
-      "borrow_fee_x": 0.0025
-    },
-    "ITW/LECO": {
-      "y": "ITW",
-      "x": "LECO",
-      "side": "long_spread",
-      "entry_date": "2026-12-14",
-      "entry_y": 271.0799865722656,
-      "entry_x": 251.77000427246094,
-      "y_shares": 26,
-      "x_shares": -10,
-      "beta": 0.3718936298849002,
-      "entry_z": -2.2858406397713824,
       "notional": 10000.0,
       "costs": 5.0,
       "borrow_fee_y": 0.0,
@@ -1354,50 +1322,94 @@
       "borrow": 0.2854124965667725,
       "pnl": 58.38479548072815,
       "reason": "converged"
+    },
+    {
+      "y": "ITW",
+      "x": "LECO",
+      "side": "long_spread",
+      "entry_date": "2026-12-14",
+      "entry_y": 271.0799865722656,
+      "entry_x": 251.77000427246094,
+      "y_shares": 26,
+      "x_shares": -10,
+      "beta": 0.3718936298849002,
+      "entry_z": -2.2858406397713824,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025,
+      "exit_date": "2026-12-24",
+      "exit_y": 281.1099853515625,
+      "exit_x": 264.4200134277344,
+      "borrow": 0.17484028074476457,
+      "pnl": 124.10503642823961,
+      "reason": "converged"
+    },
+    {
+      "y": "AMP",
+      "x": "CRBG",
+      "side": "long_spread",
+      "entry_date": "2026-12-11",
+      "entry_y": 466.8399963378906,
+      "entry_x": 29.915193557739258,
+      "y_shares": 18,
+      "x_shares": -45,
+      "beta": 0.15996555531528958,
+      "entry_z": -2.4926909608318084,
+      "notional": 10000.0,
+      "costs": 10.0,
+      "borrow_fee_y": 0.0,
+      "borrow_fee_x": 0.0025,
+      "exit_date": "2026-12-24",
+      "exit_y": 484.9800109863281,
+      "exit_x": 32.95000076293945,
+      "borrow": 0.12153047382831574,
+      "pnl": 179.83240896403788,
+      "reason": "converged"
     }
   ],
   "last_bar": {
-    "MTD/TMO": "2026-12-23",
-    "SW/PKG": "2026-12-23",
+    "MTD/TMO": "2026-12-24",
+    "SW/PKG": "2026-12-24",
     "PPL/WEC": "2026-10-27",
     "AIG/L": "2026-10-27",
-    "PPL/DUK": "2026-12-23",
-    "MTDR/OXY": "2026-12-23",
-    "LKFN/RNST": "2026-12-23",
-    "BANC/FIBK": "2026-12-23",
-    "RF/FIBK": "2026-12-23",
-    "KRG/PECO": "2026-12-23",
-    "TALO/COP": "2026-12-23",
-    "ALL/THG": "2026-12-23",
-    "SHO/APLE": "2026-12-23",
-    "IESC/STRL": "2026-12-23",
-    "MTDR/CHRD": "2026-12-23",
-    "KNX/JBHT": "2026-12-23",
-    "REG/IVT": "2026-12-23",
-    "ENTG/ICHR": "2026-12-23",
-    "SPG/IVT": "2026-12-23",
-    "D/AEE": "2026-12-23",
-    "MSCI/SPGI": "2026-12-23",
-    "KKR/BX": "2026-12-23",
-    "PDFS/COHU": "2026-12-23",
-    "FELE/LECO": "2026-12-23",
-    "RES/LBRT": "2026-12-23",
-    "VMRK/CPT": "2026-12-23",
-    "RHP/APLE": "2026-12-23",
-    "FLS/PH": "2026-12-23",
-    "PENN/CZR": "2026-12-23",
-    "IESC/EME": "2026-12-23",
-    "FDS/MORN": "2026-12-23",
-    "TRNO/EGP": "2026-12-23",
-    "RES/HAL": "2026-12-23",
-    "CWT/MSEX": "2026-12-23",
-    "TRNO/FR": "2026-12-23",
-    "PWR/STRL": "2026-12-23",
-    "YETI/BC": "2026-12-23",
-    "RL/TPR": "2026-12-23",
-    "ITW/LECO": "2026-12-23",
-    "AMP/CRBG": "2026-12-23",
-    "SSD/WMS": "2026-12-23"
+    "PPL/DUK": "2026-12-24",
+    "MTDR/OXY": "2026-12-24",
+    "LKFN/RNST": "2026-12-24",
+    "BANC/FIBK": "2026-12-24",
+    "RF/FIBK": "2026-12-24",
+    "KRG/PECO": "2026-12-24",
+    "TALO/COP": "2026-12-24",
+    "ALL/THG": "2026-12-24",
+    "SHO/APLE": "2026-12-24",
+    "IESC/STRL": "2026-12-24",
+    "MTDR/CHRD": "2026-12-24",
+    "KNX/JBHT": "2026-12-24",
+    "REG/IVT": "2026-12-24",
+    "ENTG/ICHR": "2026-12-24",
+    "SPG/IVT": "2026-12-24",
+    "D/AEE": "2026-12-24",
+    "MSCI/SPGI": "2026-12-24",
+    "KKR/BX": "2026-12-24",
+    "PDFS/COHU": "2026-12-24",
+    "FELE/LECO": "2026-12-24",
+    "RES/LBRT": "2026-12-24",
+    "VMRK/CPT": "2026-12-24",
+    "RHP/APLE": "2026-12-24",
+    "FLS/PH": "2026-12-24",
+    "PENN/CZR": "2026-12-24",
+    "IESC/EME": "2026-12-24",
+    "FDS/MORN": "2026-12-24",
+    "TRNO/EGP": "2026-12-24",
+    "RES/HAL": "2026-12-24",
+    "CWT/MSEX": "2026-12-24",
+    "TRNO/FR": "2026-12-24",
+    "PWR/STRL": "2026-12-24",
+    "YETI/BC": "2026-12-24",
+    "RL/TPR": "2026-12-24",
+    "ITW/LECO": "2026-12-24",
+    "AMP/CRBG": "2026-12-24",
+    "SSD/WMS": "2026-12-24"
   },
   "orders": [
     {
@@ -3814,11 +3826,51 @@
           "ref_price": 29.510000228881836
         }
       ]
+    },
+    {
+      "pair": "ITW/LECO",
+      "event": "close",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": -0.352485528783901,
+      "legs": [
+        {
+          "ticker": "ITW",
+          "side": "SELL",
+          "qty": 26,
+          "ref_price": 281.1099853515625
+        },
+        {
+          "ticker": "LECO",
+          "side": "BUY TO COVER",
+          "qty": 10,
+          "ref_price": 264.4200134277344
+        }
+      ]
+    },
+    {
+      "pair": "AMP/CRBG",
+      "event": "close",
+      "signal_date": "2026-12-24",
+      "execute_on": "2026-12-28",
+      "z": 0.0677447095865904,
+      "legs": [
+        {
+          "ticker": "AMP",
+          "side": "SELL",
+          "qty": 18,
+          "ref_price": 484.9800109863281
+        },
+        {
+          "ticker": "CRBG",
+          "side": "BUY TO COVER",
+          "qty": 45,
+          "ref_price": 32.95000076293945
+        }
+      ]
     }
   ],
-  "last_run_warnings": [
-    "\u26a0 Yahoo hasn't published the 2026-12-24 close yet (latest: 2026-12-23). Orders are based on the latest close available; the next run catches up."
-  ],
+  "last_run_warnings": [],
   "log": [
     {
       "date": "2026-10-27",
@@ -4617,6 +4669,20 @@
       "action": "open long_spread",
       "z": -2.1194927277679803,
       "reason": "z -2.12 \u2264 -2.0: PENN fell behind CZR, so buy PENN / short CZR (hedge ratio 5.92)"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "ITW/LECO",
+      "action": "close",
+      "z": -0.352485528783901,
+      "reason": "z -0.35 back within \u00b10.5: the spread converged, take the profit"
+    },
+    {
+      "date": "2026-12-24",
+      "pair": "AMP/CRBG",
+      "action": "close",
+      "z": 0.0677447095865904,
+      "reason": "z +0.07 back within \u00b10.5: the spread converged, take the profit"
     }
   ],
   "equity": [
@@ -5029,6 +5095,16 @@
       "gross": 164826.65924930573,
       "margin": 82413.32962465286,
       "free": 27060.30351369988
+    },
+    {
+      "date": "2026-12-24",
+      "cash": 111680.880601185,
+      "unrealised": -2179.0307416186197,
+      "equity": 109501.84985956637,
+      "open": 15,
+      "gross": 145665.34880638123,
+      "margin": 72832.67440319061,
+      "free": 36669.17545637576
     }
   ]
 }
