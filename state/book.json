@@ -1428,7 +1428,7 @@
     "TRNO/FR": "2026-12-30",
     "PWR/STRL": "2026-12-30",
     "YETI/BC": "2026-12-30",
-    "RL/TPR": "2026-12-29",
+    "RL/TPR": "2026-12-30",
     "ITW/LECO": "2026-12-30",
     "AMP/CRBG": "2026-12-30",
     "SSD/WMS": "2026-12-30"
@@ -3935,7 +3935,7 @@
     }
   ],
   "last_run_warnings": [
-    "\u26a0 no price data for RL/TPR: check the tickers in config.toml"
+    "\u26a0 Yahoo hasn't published the 2026-12-31 close yet (latest: 2026-12-30). Orders are based on the latest close available; the next run catches up."
   ],
   "log": [
     {
@@ -5209,12 +5209,12 @@
     {
       "date": "2026-12-30",
       "cash": 111961.86785863724,
-      "unrealised": -2691.0399503176072,
-      "equity": 109270.82790831964,
+      "unrealised": -2744.449770874248,
+      "equity": 109217.418087763,
       "open": 15,
-      "gross": 144066.06914520264,
-      "margin": 72033.03457260132,
-      "free": 37237.79333571832
+      "gross": 143972.89937591553,
+      "margin": 71986.44968795776,
+      "free": 37230.968399805235
     }
   ]
 }
